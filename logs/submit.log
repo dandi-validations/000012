@@ -1,0 +1,800 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2.sif to /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-11T01:35:55+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-11T01:35:55+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0: dandi validate (streaming) of Dandiset 000012 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000012 --output ./derivatives bash './code/run.sh' '.' '000012' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000012/draft/dandiset.yaml?versionId=xlCX.NGI1a5x9N3WADypKmrF21haesaf'"...
+2026-12-11T01:35:55+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.0.2"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000012 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516007_tis-1-2_cell-c3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516008_tis-1-2_cell-c3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516006_tis-1-1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516013_tis-1-2_cell-c3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516010_tis-1-2_cell-c3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516014_tis-1-2_cell-c3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516016_tis-1-2_cell-c4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516018_tis-1-2_cell-c4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516019_tis-1-2_cell-c4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516023_tis-1-2_cell-c4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516027_tis-1-2_cell-c5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516025_tis-1-2_cell-c4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516026_tis-1-2_cell-c4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516029_tis-1-2_cell-c5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516033_tis-1-2_cell-c5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516037_tis-1-2_cell-c6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516036_tis-1-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518000_tis-2-1_cell-c8_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516040_tis-1-2_cell-c6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516041_tis-1-2_cell-c6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518001_cell-c8_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518003_cell-c8_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518005_cell-c8_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518011_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518004_cell-c8_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518013_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518017_tis-2-2_cell-c10_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518016_tis-2-2_cell-c10_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518018_tis-2-2_cell-c10_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518023_tis-2-2_cell-c11_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518021_tis-2-2_cell-c10_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518024_tis-2-2_cell-c11_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518025_tis-2-2_cell-c11_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518026_tis-2-2_cell-c11_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518028_tis-2-2_cell-c11_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518029_tis-2-2_cell-c11_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518032_tis-2-2_cell-c12_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518033_tis-2-2_cell-c12_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518038_tis-2-2_cell-c13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518036_tis-2-2_cell-c12_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518039_tis-2-2_cell-c13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518041_tis-2-2_cell-c13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518047_tis-2-2_cell-c13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518046_tis-2-2_cell-c13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518044_tis-2-2_cell-c13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518052_tis-2-2_cell-c14_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518048_tis-2-2_cell-c13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518051_tis-2-2_cell-c13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518055_tis-2-2_cell-c14_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518054_tis-2-2_cell-c14_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18519000_tis-2-2_cell-c15_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518060_tis-2-2_cell-c14_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518059_tis-2-2_cell-c14_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18519001_tis-2-2_cell-c15_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18519004_tis-2-2_cell-c16_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18519007_tis-2-2_cell-c16_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18519005_tis-2-2_cell-c16_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523003_tis-3-1_cell-c18_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523004_tis-3-1_cell-c18_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523008_tis-3-1_cell-c19_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523009_tis-3-1_cell-c19_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523010_tis-3-1_cell-c19_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523011_tis-3-1_cell-c19_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523015_tis-3-1_cell-c20_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523017_tis-3-1_cell-c20_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523018_tis-3-1_cell-c20_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523024_tis-3-2_cell-c21_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523020_tis-3-1_cell-c20_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523025_tis-3-2_cell-c21_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523033_tis-3-2_cell-c22_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523029_tis-3-2_cell-c21_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523031_tis-3-2_cell-c21_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523032_tis-3-2_cell-c21_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523030_tis-3-2_cell-c21_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523036_tis-3-2_cell-c22_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523040_tis-3-2_cell-c23_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523041_tis-3-2_cell-c23_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523046_tis-3-2_cell-c24_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523042_tis-3-2_cell-c23_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523045_tis-3-2_cell-c23_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523043_tis-3-2_cell-c23_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523049_tis-3-2_cell-c24_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523048_tis-3-2_cell-c24_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523050_tis-3-2_cell-c24_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523057_tis-3-2_cell-c25_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523058_tis-3-2_cell-c25_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523055_tis-3-2_cell-c24_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523063_tis-3-2_cell-c26_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523064_tis-3-2_cell-c26_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523060_tis-3-2_cell-c25_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523062_tis-3-2_cell-c25_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523065_tis-3-2_cell-c26_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523066_tis-3-2_cell-c26_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523068_tis-3-2_cell-c26_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523070_tis-3-2_cell-c27_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523047_tis-3-2_cell-c24_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523051_tis-3-2_cell-c24_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523053_tis-3-2_cell-c24_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523052_tis-3-2_cell-c24_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523054_tis-3-2_cell-c24_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523056_tis-3-2_cell-c24_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523059_tis-3-2_cell-c25_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523061_tis-3-2_cell-c25_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523067_tis-3-2_cell-c26_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523069_tis-3-2_cell-c26_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523072_tis-3-2_cell-c27_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523073_tis-3-2_cell-c27_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523076_tis-3-2_cell-c27_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523075_tis-3-2_cell-c27_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523079_tis-3-2_cell-c28_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523082_tis-3-2_cell-c28_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523084_tis-3-2_cell-c29_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523085_tis-3-2_cell-c29_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523086_tis-3-2_cell-c29_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523089_tis-3-2_cell-c29_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523091_tis-3-2_cell-c30_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523093_tis-3-2_cell-c30_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530002_tis-4-1_cell-c32_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530003_tis-4-1_cell-c32_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530007_tis-4-1_cell-c34_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530004_tis-4-1_cell-c32_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530008_tis-4-1_cell-c34_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530009_tis-4-1_cell-c34_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530010_tis-4-1_cell-c34_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530012_tis-4-1_cell-c34_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530017_tis-4-1_cell-c35_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530016_tis-4-1_cell-c35_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530018_tis-4-1_cell-c35_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518015_tis-2-2_cell-c10_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518014_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518022_tis-2-2_cell-c11_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518019_tis-2-2_cell-c10_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518020_tis-2-2_cell-c10_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518031_tis-2-2_cell-c12_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518027_tis-2-2_cell-c11_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518030_tis-2-2_cell-c11_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518034_tis-2-2_cell-c12_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518035_tis-2-2_cell-c12_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518037_tis-2-2_cell-c12_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518040_tis-2-2_cell-c13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518042_tis-2-2_cell-c13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518043_tis-2-2_cell-c13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518045_tis-2-2_cell-c13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518049_tis-2-2_cell-c13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518050_tis-2-2_cell-c13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518053_tis-2-2_cell-c14_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518056_tis-2-2_cell-c14_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518057_tis-2-2_cell-c14_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518058_tis-2-2_cell-c14_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18519002_tis-2-2_cell-c15_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18519003_tis-2-2_cell-c15_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523000_tis-3-1_cell-c18_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18519008_tis-2-2_cell-c16_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18519006_tis-2-2_cell-c16_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523001_tis-3-1_cell-c18_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523002_tis-3-1_cell-c18_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523006_tis-3-1_cell-c18_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523005_tis-3-1_cell-c18_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523007_tis-3-1_cell-c18_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523012_tis-3-1_cell-c19_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523016_tis-3-1_cell-c20_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523014_tis-3-1_cell-c19_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523013_tis-3-1_cell-c19_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523019_tis-3-1_cell-c20_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523022_tis-3-1_cell-c20_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523021_tis-3-1_cell-c20_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523023_tis-3-1_cell-c20_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523026_tis-3-2_cell-c21_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523027_tis-3-2_cell-c21_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523028_tis-3-2_cell-c21_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523035_tis-3-2_cell-c22_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523034_tis-3-2_cell-c22_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523039_tis-3-2_cell-c23_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523037_tis-3-2_cell-c22_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523038_tis-3-2_cell-c22_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523044_tis-3-2_cell-c23_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523071_tis-3-2_cell-c27_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523077_tis-3-2_cell-c28_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523074_tis-3-2_cell-c27_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523078_tis-3-2_cell-c28_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523080_tis-3-2_cell-c28_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523081_tis-3-2_cell-c28_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523083_tis-3-2_cell-c28_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523087_tis-3-2_cell-c29_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523088_tis-3-2_cell-c29_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523090_tis-3-2_cell-c30_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523092_tis-3-2_cell-c30_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530001_tis-4-1_cell-c32_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523095_tis-3-2_cell-c30_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-3/sub-3_ses-18523094_tis-3-2_cell-c30_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530006_tis-4-1_cell-c32_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530005_tis-4-1_cell-c32_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530011_tis-4-1_cell-c34_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530015_tis-4-1_cell-c35_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530013_tis-4-1_cell-c34_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530021_tis-4-1_cell-c35_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530014_tis-4-1_cell-c34_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530023_tis-4-1_cell-c36_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530024_tis-4-1_cell-c36_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530026_tis-4-1_cell-c36_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530029_tis-4-1_cell-c37_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530022_tis-4-1_cell-c35_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530028_tis-4-1_cell-c37_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531000_tis-4-1_cell-c38_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530032_tis-4-1_cell-c37_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531002_tis-4-1_cell-c38_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531006_tis-4-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531009_tis-4-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531011_tis-4-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531015_tis-4-2_cell-c40_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531012_tis-4-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531016_tis-4-2_cell-c40_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531014_tis-4-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531023_tis-4-2_cell-c41_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531024_tis-4-2_cell-c41_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531021_tis-4-2_cell-c40_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531028_tis-4-2_cell-c41_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531031_tis-4-2_cell-c42_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531032_tis-4-2_cell-c42_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531033_tis-4-2_cell-c42_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531039_tis-4-2_cell-c43_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531036_tis-4-2_cell-c42_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531042_tis-4-2_cell-c43_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531043_tis-4-2_cell-c43_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531047_tis-4-2_cell-c44_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531051_tis-4-2_cell-c45_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531049_tis-4-2_cell-c44_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531052_tis-4-2_cell-c45_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531050_tis-4-2_cell-c44_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531055_tis-4-2_cell-c45_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530020_tis-4-1_cell-c35_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530019_tis-4-1_cell-c35_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530025_tis-4-1_cell-c36_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530027_tis-4-1_cell-c36_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530033_tis-4-1_cell-c37_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530030_tis-4-1_cell-c37_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530031_tis-4-1_cell-c37_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531001_tis-4-1_cell-c38_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18530034_tis-4-1_cell-c37_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531005_tis-4-2_cell-c39_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531003_tis-4-1_cell-c38_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531007_tis-4-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531004_tis-4-1_cell-c38_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531008_tis-4-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531010_tis-4-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531013_tis-4-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531017_tis-4-2_cell-c40_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531018_tis-4-2_cell-c40_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531019_tis-4-2_cell-c40_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531020_tis-4-2_cell-c40_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531025_tis-4-2_cell-c41_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531022_tis-4-2_cell-c40_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531026_tis-4-2_cell-c41_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531027_tis-4-2_cell-c41_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531029_tis-4-2_cell-c41_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531030_tis-4-2_cell-c42_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531034_tis-4-2_cell-c42_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531035_tis-4-2_cell-c42_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531037_tis-4-2_cell-c43_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531038_tis-4-2_cell-c43_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531040_tis-4-2_cell-c43_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531041_tis-4-2_cell-c43_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531045_tis-4-2_cell-c44_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531046_tis-4-2_cell-c44_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531044_tis-4-2_cell-c43_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531048_tis-4-2_cell-c44_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531053_tis-4-2_cell-c45_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531054_tis-4-2_cell-c45_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-4/sub-4_ses-18531056_tis-4-2_cell-c45_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516000_tis-1-1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516001_tis-1-1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516004_tis-1-1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516003_tis-1-1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516002_tis-1-1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516005_tis-1-1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516009_tis-1-2_cell-c3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516011_tis-1-2_cell-c3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516012_tis-1-2_cell-c3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516017_tis-1-2_cell-c4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516015_tis-1-2_cell-c3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516020_tis-1-2_cell-c4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516021_tis-1-2_cell-c4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516022_tis-1-2_cell-c4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516024_tis-1-2_cell-c4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516028_tis-1-2_cell-c5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516032_tis-1-2_cell-c5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516030_tis-1-2_cell-c5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516031_tis-1-2_cell-c5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516034_tis-1-2_cell-c5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516035_tis-1-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516039_tis-1-2_cell-c6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516038_tis-1-2_cell-c6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516043_tis-1-2_cell-c6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-1/sub-1_ses-18516042_tis-1-2_cell-c6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518010_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518002_cell-c8_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000012/sub-2/sub-2_ses-18518012_icephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 297)
+Registered 297 of 297 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000012 (--missing-file-content=stream, -J 8) ===
+2026-12-11 01:36:01,879 [    INFO] Validating 297 files
+2026-12-11 01:36:11,046 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-11 01:36:11,698 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-11 01:36:11,700 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-11 01:36:11,708 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-11 01:36:11,825 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-11 01:36:11,989 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-11 01:36:11,997 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-11 01:36:12,210 [    INFO] [1/297] sub-4/sub-4_ses-18530025_tis-4-1_cell-c36_icephys.nwb: 3 issues
+2026-12-11 01:36:12,399 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-11 01:36:12,668 [    INFO] [2/297] sub-4/sub-4_ses-18530017_tis-4-1_cell-c35_icephys.nwb: 3 issues
+2026-12-11 01:36:12,872 [    INFO] [3/297] sub-4/sub-4_ses-18530024_tis-4-1_cell-c36_icephys.nwb: 3 issues
+2026-12-11 01:36:12,989 [    INFO] [4/297] sub-4/sub-4_ses-18530018_tis-4-1_cell-c35_icephys.nwb: 3 issues
+2026-12-11 01:36:13,089 [    INFO] [5/297] sub-4/sub-4_ses-18531008_tis-4-2_icephys.nwb: 3 issues
+2026-12-11 01:36:13,314 [    INFO] [6/297] sub-4/sub-4_ses-18531020_tis-4-2_cell-c40_icephys.nwb: 3 issues
+2026-12-11 01:36:13,345 [    INFO] [7/297] sub-4/sub-4_ses-18531048_tis-4-2_cell-c44_icephys.nwb: 3 issues
+2026-12-11 01:36:13,821 [    INFO] [8/297] sub-4/sub-4_ses-18531033_tis-4-2_cell-c42_icephys.nwb: 3 issues
+2026-12-11 01:36:16,241 [    INFO] [9/297] sub-4/sub-4_ses-18530002_tis-4-1_cell-c32_icephys.nwb: 3 issues
+2026-12-11 01:36:16,472 [    INFO] [10/297] sub-4/sub-4_ses-18531049_tis-4-2_cell-c44_icephys.nwb: 3 issues
+2026-12-11 01:36:16,554 [    INFO] [11/297] sub-4/sub-4_ses-18531046_tis-4-2_cell-c44_icephys.nwb: 3 issues
+2026-12-11 01:36:16,904 [    INFO] [12/297] sub-4/sub-4_ses-18531055_tis-4-2_cell-c45_icephys.nwb: 3 issues
+2026-12-11 01:36:17,362 [    INFO] [13/297] sub-4/sub-4_ses-18530009_tis-4-1_cell-c34_icephys.nwb: 3 issues
+2026-12-11 01:36:17,531 [    INFO] [14/297] sub-4/sub-4_ses-18531026_tis-4-2_cell-c41_icephys.nwb: 3 issues
+2026-12-11 01:36:17,890 [    INFO] [15/297] sub-4/sub-4_ses-18531053_tis-4-2_cell-c45_icephys.nwb: 3 issues
+2026-12-11 01:36:17,908 [    INFO] [16/297] sub-4/sub-4_ses-18530030_tis-4-1_cell-c37_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:36:19,178 [    INFO] [17/297] sub-4/sub-4_ses-18531041_tis-4-2_cell-c43_icephys.nwb: 3 issues
+2026-12-11 01:36:19,193 [    INFO] [18/297] sub-4/sub-4_ses-18530007_tis-4-1_cell-c34_icephys.nwb: 3 issues
+2026-12-11 01:36:19,623 [    INFO] [19/297] sub-4/sub-4_ses-18531006_tis-4-2_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:36:20,176 [    INFO] [20/297] sub-4/sub-4_ses-18531023_tis-4-2_cell-c41_icephys.nwb: 3 issues
+2026-12-11 01:36:20,425 [    INFO] [21/297] sub-4/sub-4_ses-18531052_tis-4-2_cell-c45_icephys.nwb: 3 issues
+2026-12-11 01:36:21,788 [    INFO] [22/297] sub-4/sub-4_ses-18531009_tis-4-2_icephys.nwb: 3 issues
+2026-12-11 01:36:22,390 [    INFO] [23/297] sub-4/sub-4_ses-18531003_tis-4-1_cell-c38_icephys.nwb: 3 issues
+2026-12-11 01:36:22,439 [    INFO] [24/297] sub-4/sub-4_ses-18531012_tis-4-2_icephys.nwb: 3 issues
+2026-12-11 01:36:22,741 [    INFO] [25/297] sub-4/sub-4_ses-18531029_tis-4-2_cell-c41_icephys.nwb: 4 issues
+2026-12-11 01:36:23,337 [    INFO] [26/297] sub-4/sub-4_ses-18531040_tis-4-2_cell-c43_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:36:24,317 [    INFO] [27/297] sub-4/sub-4_ses-18530028_tis-4-1_cell-c37_icephys.nwb: 3 issues
+2026-12-11 01:36:24,319 [    INFO] [28/297] sub-4/sub-4_ses-18531013_tis-4-2_icephys.nwb: 3 issues
+2026-12-11 01:36:24,610 [    INFO] [29/297] sub-4/sub-4_ses-18531050_tis-4-2_cell-c44_icephys.nwb: 4 issues
+2026-12-11 01:36:26,223 [    INFO] [30/297] sub-4/sub-4_ses-18530008_tis-4-1_cell-c34_icephys.nwb: 3 issues
+2026-12-11 01:36:26,239 [    INFO] [31/297] sub-4/sub-4_ses-18531056_tis-4-2_cell-c45_icephys.nwb: 4 issues
+2026-12-11 01:36:26,761 [    INFO] [32/297] sub-4/sub-4_ses-18531025_tis-4-2_cell-c41_icephys.nwb: 3 issues
+2026-12-11 01:36:27,913 [    INFO] [33/297] sub-4/sub-4_ses-18530016_tis-4-1_cell-c35_icephys.nwb: 3 issues
+2026-12-11 01:36:27,961 [    INFO] [34/297] sub-4/sub-4_ses-18530022_tis-4-1_cell-c35_icephys.nwb: 4 issues
+2026-12-11 01:36:28,516 [    INFO] [35/297] sub-4/sub-4_ses-18531019_tis-4-2_cell-c40_icephys.nwb: 3 issues
+2026-12-11 01:36:28,927 [    INFO] [36/297] sub-4/sub-4_ses-18530011_tis-4-1_cell-c34_icephys.nwb: 3 issues
+2026-12-11 01:36:29,073 [    INFO] [37/297] sub-4/sub-4_ses-18531054_tis-4-2_cell-c45_icephys.nwb: 3 issues
+2026-12-11 01:36:30,660 [    INFO] [38/297] sub-4/sub-4_ses-18531004_tis-4-1_cell-c38_icephys.nwb: 3 issues
+2026-12-11 01:36:30,696 [    INFO] [39/297] sub-4/sub-4_ses-18531027_tis-4-2_cell-c41_icephys.nwb: 3 issues
+2026-12-11 01:36:30,750 [    INFO] [40/297] sub-4/sub-4_ses-18530033_tis-4-1_cell-c37_icephys.nwb: 3 issues
+2026-12-11 01:36:31,149 [    INFO] [41/297] sub-4/sub-4_ses-18530029_tis-4-1_cell-c37_icephys.nwb: 3 issues
+2026-12-11 01:36:31,218 [    INFO] [42/297] sub-4/sub-4_ses-18530032_tis-4-1_cell-c37_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:36:31,893 [    INFO] [43/297] sub-4/sub-4_ses-18531037_tis-4-2_cell-c43_icephys.nwb: 3 issues
+2026-12-11 01:36:33,556 [    INFO] [44/297] sub-4/sub-4_ses-18531010_tis-4-2_icephys.nwb: 3 issues
+2026-12-11 01:36:33,677 [    INFO] [45/297] sub-4/sub-4_ses-18531017_tis-4-2_cell-c40_icephys.nwb: 3 issues
+2026-12-11 01:36:34,101 [    INFO] [46/297] sub-4/sub-4_ses-18531001_tis-4-1_cell-c38_icephys.nwb: 3 issues
+2026-12-11 01:36:34,422 [    INFO] [47/297] sub-4/sub-4_ses-18530005_tis-4-1_cell-c32_icephys.nwb: 4 issues
+2026-12-11 01:36:34,521 [    INFO] [48/297] sub-4/sub-4_ses-18531007_tis-4-2_icephys.nwb: 3 issues
+2026-12-11 01:36:34,798 [    INFO] [49/297] sub-4/sub-4_ses-18530014_tis-4-1_cell-c34_icephys.nwb: 4 issues
+2026-12-11 01:36:35,108 [    INFO] [50/297] sub-4/sub-4_ses-18530019_tis-4-1_cell-c35_icephys.nwb: 3 issues
+2026-12-11 01:36:35,285 [    INFO] [51/297] sub-4/sub-4_ses-18530006_tis-4-1_cell-c32_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:36:37,736 [    INFO] [52/297] sub-4/sub-4_ses-18530015_tis-4-1_cell-c35_icephys.nwb: 3 issues
+2026-12-11 01:36:37,849 [    INFO] [53/297] sub-4/sub-4_ses-18531028_tis-4-2_cell-c41_icephys.nwb: 3 issues
+2026-12-11 01:36:38,108 [    INFO] [54/297] sub-4/sub-4_ses-18530021_tis-4-1_cell-c35_icephys.nwb: 3 issues
+2026-12-11 01:36:38,960 [    INFO] [55/297] sub-4/sub-4_ses-18531035_tis-4-2_cell-c42_icephys.nwb: 3 issues
+2026-12-11 01:36:39,083 [    INFO] [56/297] sub-4/sub-4_ses-18530026_tis-4-1_cell-c36_icephys.nwb: 3 issues
+2026-12-11 01:36:39,451 [    INFO] [57/297] sub-4/sub-4_ses-18531021_tis-4-2_cell-c40_icephys.nwb: 3 issues
+2026-12-11 01:36:39,534 [    INFO] [58/297] sub-4/sub-4_ses-18531032_tis-4-2_cell-c42_icephys.nwb: 3 issues
+2026-12-11 01:36:39,644 [    INFO] [59/297] sub-4/sub-4_ses-18530012_tis-4-1_cell-c34_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:36:42,720 [    INFO] [60/297] sub-4/sub-4_ses-18531045_tis-4-2_cell-c44_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:36:42,934 [    INFO] [61/297] sub-4/sub-4_ses-18531051_tis-4-2_cell-c45_icephys.nwb: 3 issues
+2026-12-11 01:36:43,024 [    INFO] [62/297] sub-4/sub-4_ses-18531039_tis-4-2_cell-c43_icephys.nwb: 3 issues
+2026-12-11 01:36:43,093 [    INFO] [63/297] sub-4/sub-4_ses-18531022_tis-4-2_cell-c40_icephys.nwb: 4 issues
+2026-12-11 01:36:43,667 [    INFO] [64/297] sub-4/sub-4_ses-18531002_tis-4-1_cell-c38_icephys.nwb: 3 issues
+2026-12-11 01:36:44,095 [    INFO] [65/297] sub-4/sub-4_ses-18531042_tis-4-2_cell-c43_icephys.nwb: 3 issues
+2026-12-11 01:36:44,183 [    INFO] [66/297] sub-4/sub-4_ses-18531047_tis-4-2_cell-c44_icephys.nwb: 3 issues
+2026-12-11 01:36:44,266 [    INFO] [67/297] sub-4/sub-4_ses-18530034_tis-4-1_cell-c37_icephys.nwb: 4 issues
+2026-12-11 01:36:45,852 [    INFO] [68/297] sub-4/sub-4_ses-18531016_tis-4-2_cell-c40_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:36:46,749 [    INFO] [69/297] sub-4/sub-4_ses-18531005_tis-4-2_cell-c39_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:36:46,999 [    INFO] [70/297] sub-4/sub-4_ses-18531015_tis-4-2_cell-c40_icephys.nwb: 3 issues
+2026-12-11 01:36:47,117 [    INFO] [71/297] sub-4/sub-4_ses-18531043_tis-4-2_cell-c43_icephys.nwb: 3 issues
+2026-12-11 01:36:47,371 [    INFO] [72/297] sub-4/sub-4_ses-18530013_tis-4-1_cell-c34_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:36:47,438 [    INFO] [73/297] sub-4/sub-4_ses-18531000_tis-4-1_cell-c38_icephys.nwb: 3 issues
+2026-12-11 01:36:47,581 [    INFO] [74/297] sub-4/sub-4_ses-18531031_tis-4-2_cell-c42_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:36:47,613 [    INFO] [75/297] sub-4/sub-4_ses-18531030_tis-4-2_cell-c42_icephys.nwb: 3 issues
+2026-12-11 01:36:49,784 [    INFO] [76/297] sub-4/sub-4_ses-18531011_tis-4-2_icephys.nwb: 3 issues
+2026-12-11 01:36:50,555 [    INFO] [77/297] sub-4/sub-4_ses-18531034_tis-4-2_cell-c42_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:36:50,782 [    INFO] [78/297] sub-4/sub-4_ses-18530001_tis-4-1_cell-c32_icephys.nwb: 3 issues
+2026-12-11 01:36:51,537 [    INFO] [79/297] sub-4/sub-4_ses-18530027_tis-4-1_cell-c36_icephys.nwb: 3 issues
+2026-12-11 01:36:51,772 [    INFO] [80/297] sub-4/sub-4_ses-18530031_tis-4-1_cell-c37_icephys.nwb: 3 issues
+2026-12-11 01:36:51,934 [    INFO] [81/297] sub-4/sub-4_ses-18530003_tis-4-1_cell-c32_icephys.nwb: 3 issues
+2026-12-11 01:36:52,633 [    INFO] [82/297] sub-4/sub-4_ses-18530020_tis-4-1_cell-c35_icephys.nwb: 3 issues
+2026-12-11 01:36:53,401 [    INFO] [83/297] sub-4/sub-4_ses-18531036_tis-4-2_cell-c42_icephys.nwb: 4 issues
+2026-12-11 01:36:53,753 [    INFO] [84/297] sub-4/sub-4_ses-18531038_tis-4-2_cell-c43_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:36:54,307 [    INFO] [85/297] sub-4/sub-4_ses-18530023_tis-4-1_cell-c36_icephys.nwb: 3 issues
+2026-12-11 01:36:54,420 [    INFO] [86/297] sub-4/sub-4_ses-18531014_tis-4-2_icephys.nwb: 4 issues
+2026-12-11 01:36:55,979 [    INFO] [87/297] sub-4/sub-4_ses-18531044_tis-4-2_cell-c43_icephys.nwb: 4 issues
+2026-12-11 01:36:56,551 [    INFO] [88/297] sub-4/sub-4_ses-18530010_tis-4-1_cell-c34_icephys.nwb: 3 issues
+2026-12-11 01:36:56,742 [    INFO] [89/297] sub-4/sub-4_ses-18531018_tis-4-2_cell-c40_icephys.nwb: 3 issues
+2026-12-11 01:36:56,901 [    INFO] [90/297] sub-4/sub-4_ses-18531024_tis-4-2_cell-c41_icephys.nwb: 3 issues
+2026-12-11 01:36:57,531 [    INFO] [91/297] sub-4/sub-4_ses-18530004_tis-4-1_cell-c32_icephys.nwb: 3 issues
+2026-12-11 01:36:58,023 [    INFO] [92/297] sub-2/sub-2_ses-18518027_tis-2-2_cell-c11_icephys.nwb: 3 issues
+2026-12-11 01:36:58,792 [    INFO] [93/297] sub-2/sub-2_ses-18518059_tis-2-2_cell-c14_icephys.nwb: 3 issues
+2026-12-11 01:36:58,813 [    INFO] [94/297] sub-2/sub-2_ses-18519002_tis-2-2_cell-c15_icephys.nwb: 3 issues
+2026-12-11 01:36:58,889 [    INFO] [95/297] sub-2/sub-2_ses-18518032_tis-2-2_cell-c12_icephys.nwb: 3 issues
+2026-12-11 01:36:59,145 [    INFO] [96/297] sub-2/sub-2_ses-18518013_icephys.nwb: 3 issues
+2026-12-11 01:36:59,913 [    INFO] [97/297] sub-2/sub-2_ses-18518024_tis-2-2_cell-c11_icephys.nwb: 3 issues
+2026-12-11 01:37:00,572 [    INFO] [98/297] sub-2/sub-2_ses-18518040_tis-2-2_cell-c13_icephys.nwb: 3 issues
+2026-12-11 01:37:00,835 [    INFO] [99/297] sub-2/sub-2_ses-18518048_tis-2-2_cell-c13_icephys.nwb: 3 issues
+2026-12-11 01:37:01,448 [    INFO] [100/297] sub-2/sub-2_ses-18518057_tis-2-2_cell-c14_icephys.nwb: 3 issues
+2026-12-11 01:37:01,459 [    INFO] [101/297] sub-2/sub-2_ses-18518056_tis-2-2_cell-c14_icephys.nwb: 3 issues
+2026-12-11 01:37:02,089 [    INFO] [102/297] sub-2/sub-2_ses-18518049_tis-2-2_cell-c13_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_1' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:37:02,644 [    INFO] [103/297] sub-2/sub-2_ses-18518017_tis-2-2_cell-c10_icephys.nwb: 3 issues
+2026-12-11 01:37:02,720 [    INFO] [104/297] sub-2/sub-2_ses-18518019_tis-2-2_cell-c10_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:37:03,113 [    INFO] [105/297] sub-2/sub-2_ses-18519000_tis-2-2_cell-c15_icephys.nwb: 3 issues
+2026-12-11 01:37:03,442 [    INFO] [106/297] sub-2/sub-2_ses-18518058_tis-2-2_cell-c14_icephys.nwb: 3 issues
+2026-12-11 01:37:05,460 [    INFO] [107/297] sub-2/sub-2_ses-18518035_tis-2-2_cell-c12_icephys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:37:05,685 [    INFO] [108/297] sub-2/sub-2_ses-18518052_tis-2-2_cell-c14_icephys.nwb: 3 issues
+2026-12-11 01:37:05,887 [    INFO] [109/297] sub-2/sub-2_ses-18518042_tis-2-2_cell-c13_icephys.nwb: 3 issues
+2026-12-11 01:37:06,019 [    INFO] [110/297] sub-2/sub-2_ses-18518046_tis-2-2_cell-c13_icephys.nwb: 3 issues
+2026-12-11 01:37:06,256 [    INFO] [111/297] sub-2/sub-2_ses-18518021_tis-2-2_cell-c10_icephys.nwb: 3 issues
+2026-12-11 01:37:06,275 [    INFO] [112/297] sub-2/sub-2_ses-18518036_tis-2-2_cell-c12_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:37:06,395 [    INFO] [113/297] sub-2/sub-2_ses-18518022_tis-2-2_cell-c11_icephys.nwb: 3 issues
+2026-12-11 01:37:07,079 [    INFO] [114/297] sub-2/sub-2_ses-18519008_tis-2-2_cell-c16_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:37:09,230 [    INFO] [115/297] sub-2/sub-2_ses-18518012_icephys.nwb: 3 issues
+2026-12-11 01:37:09,505 [    INFO] [116/297] sub-2/sub-2_ses-18518053_tis-2-2_cell-c14_icephys.nwb: 3 issues
+2026-12-11 01:37:09,684 [    INFO] [117/297] sub-2/sub-2_ses-18518016_tis-2-2_cell-c10_icephys.nwb: 3 issues
+2026-12-11 01:37:09,689 [    INFO] [118/297] sub-2/sub-2_ses-18518034_tis-2-2_cell-c12_icephys.nwb: 3 issues
+2026-12-11 01:37:09,747 [    INFO] [119/297] sub-2/sub-2_ses-18518014_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:37:10,020 [    INFO] [120/297] sub-2/sub-2_ses-18518031_tis-2-2_cell-c12_icephys.nwb: 3 issues
+2026-12-11 01:37:10,232 [    INFO] [121/297] sub-2/sub-2_ses-18518018_tis-2-2_cell-c10_icephys.nwb: 3 issues
+2026-12-11 01:37:10,723 [    INFO] [122/297] sub-2/sub-2_ses-18518060_tis-2-2_cell-c14_icephys.nwb: 3 issues
+2026-12-11 01:37:12,403 [    INFO] [123/297] sub-2/sub-2_ses-18518039_tis-2-2_cell-c13_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:37:13,527 [    INFO] [124/297] sub-2/sub-2_ses-18518038_tis-2-2_cell-c13_icephys.nwb: 3 issues
+2026-12-11 01:37:13,814 [    INFO] [125/297] sub-2/sub-2_ses-18518004_cell-c8_icephys.nwb: 3 issues
+2026-12-11 01:37:14,112 [    INFO] [126/297] sub-2/sub-2_ses-18518047_tis-2-2_cell-c13_icephys.nwb: 3 issues
+2026-12-11 01:37:14,328 [    INFO] [127/297] sub-2/sub-2_ses-18518043_tis-2-2_cell-c13_icephys.nwb: 3 issues
+2026-12-11 01:37:14,522 [    INFO] [128/297] sub-2/sub-2_ses-18518002_cell-c8_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:37:14,821 [    INFO] [129/297] sub-2/sub-2_ses-18518010_icephys.nwb: 3 issues
+2026-12-11 01:37:15,020 [    INFO] [130/297] sub-2/sub-2_ses-18518037_tis-2-2_cell-c12_icephys.nwb: 3 issues
+2026-12-11 01:37:15,363 [    INFO] [131/297] sub-2/sub-2_ses-18519005_tis-2-2_cell-c16_icephys.nwb: 3 issues
+2026-12-11 01:37:16,937 [    INFO] [132/297] sub-2/sub-2_ses-18518054_tis-2-2_cell-c14_icephys.nwb: 3 issues
+2026-12-11 01:37:17,015 [    INFO] [133/297] sub-2/sub-2_ses-18518023_tis-2-2_cell-c11_icephys.nwb: 3 issues
+2026-12-11 01:37:18,466 [    INFO] [134/297] sub-2/sub-2_ses-18518025_tis-2-2_cell-c11_icephys.nwb: 3 issues
+2026-12-11 01:37:18,749 [    INFO] [135/297] sub-2/sub-2_ses-18518005_cell-c8_icephys.nwb: 3 issues
+2026-12-11 01:37:18,965 [    INFO] [136/297] sub-2/sub-2_ses-18518051_tis-2-2_cell-c13_icephys.nwb: 4 issues
+2026-12-11 01:37:19,414 [    INFO] [137/297] sub-2/sub-2_ses-18518044_tis-2-2_cell-c13_icephys.nwb: 4 issues
+2026-12-11 01:37:19,624 [    INFO] [138/297] sub-2/sub-2_ses-18519006_tis-2-2_cell-c16_icephys.nwb: 3 issues
+2026-12-11 01:37:19,813 [    INFO] [139/297] sub-2/sub-2_ses-18518028_tis-2-2_cell-c11_icephys.nwb: 3 issues
+2026-12-11 01:37:19,924 [    INFO] [140/297] sub-2/sub-2_ses-18519001_tis-2-2_cell-c15_icephys.nwb: 3 issues
+2026-12-11 01:37:21,660 [    INFO] [141/297] sub-2/sub-2_ses-18518011_icephys.nwb: 3 issues
+2026-12-11 01:37:21,915 [    INFO] [142/297] sub-2/sub-2_ses-18518055_tis-2-2_cell-c14_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:37:22,042 [    INFO] [143/297] sub-2/sub-2_ses-18519004_tis-2-2_cell-c16_icephys.nwb: 3 issues
+2026-12-11 01:37:22,272 [    INFO] [144/297] sub-2/sub-2_ses-18518026_tis-2-2_cell-c11_icephys.nwb: 3 issues
+2026-12-11 01:37:22,360 [    INFO] [145/297] sub-2/sub-2_ses-18518033_tis-2-2_cell-c12_icephys.nwb: 3 issues
+2026-12-11 01:37:22,789 [    INFO] [146/297] sub-2/sub-2_ses-18518001_cell-c8_icephys.nwb: 3 issues
+2026-12-11 01:37:23,573 [    INFO] [147/297] sub-2/sub-2_ses-18518003_cell-c8_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:37:24,365 [    INFO] [148/297] sub-2/sub-2_ses-18518015_tis-2-2_cell-c10_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:37:24,900 [    INFO] [149/297] sub-2/sub-2_ses-18518000_tis-2-1_cell-c8_icephys.nwb: 3 issues
+2026-12-11 01:37:25,264 [    INFO] [150/297] sub-2/sub-2_ses-18518029_tis-2-2_cell-c11_icephys.nwb: 4 issues
+2026-12-11 01:37:26,572 [    INFO] [151/297] sub-2/sub-2_ses-18518020_tis-2-2_cell-c10_icephys.nwb: 3 issues
+2026-12-11 01:37:26,609 [    INFO] [152/297] sub-2/sub-2_ses-18518050_tis-2-2_cell-c13_icephys.nwb: 3 issues
+2026-12-11 01:37:26,854 [    INFO] [153/297] sub-2/sub-2_ses-18518045_tis-2-2_cell-c13_icephys.nwb: 3 issues
+2026-12-11 01:37:28,019 [    INFO] [154/297] sub-2/sub-2_ses-18518041_tis-2-2_cell-c13_icephys.nwb: 3 issues
+2026-12-11 01:37:28,646 [    INFO] [155/297] sub-2/sub-2_ses-18519007_tis-2-2_cell-c16_icephys.nwb: 3 issues
+2026-12-11 01:37:28,790 [    INFO] [156/297] sub-2/sub-2_ses-18519003_tis-2-2_cell-c15_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:37:29,216 [    INFO] [157/297] sub-3/sub-3_ses-18523015_tis-3-1_cell-c20_icephys.nwb: 3 issues
+2026-12-11 01:37:29,359 [    INFO] [158/297] sub-3/sub-3_ses-18523021_tis-3-1_cell-c20_icephys.nwb: 3 issues
+2026-12-11 01:37:30,096 [    INFO] [159/297] sub-2/sub-2_ses-18518030_tis-2-2_cell-c11_icephys.nwb: 3 issues
+2026-12-11 01:37:30,645 [    INFO] [160/297] sub-3/sub-3_ses-18523036_tis-3-2_cell-c22_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:37:31,789 [    INFO] [161/297] sub-3/sub-3_ses-18523046_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-11 01:37:32,045 [    INFO] [162/297] sub-3/sub-3_ses-18523088_tis-3-2_cell-c29_icephys.nwb: 3 issues
+2026-12-11 01:37:32,147 [    INFO] [163/297] sub-3/sub-3_ses-18523023_tis-3-1_cell-c20_icephys.nwb: 3 issues
+2026-12-11 01:37:32,924 [    INFO] [164/297] sub-3/sub-3_ses-18523050_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-11 01:37:33,775 [    INFO] [165/297] sub-3/sub-3_ses-18523066_tis-3-2_cell-c26_icephys.nwb: 3 issues
+2026-12-11 01:37:33,939 [    INFO] [166/297] sub-3/sub-3_ses-18523080_tis-3-2_cell-c28_icephys.nwb: 3 issues
+2026-12-11 01:37:34,246 [    INFO] [167/297] sub-3/sub-3_ses-18523002_tis-3-1_cell-c18_icephys.nwb: 3 issues
+2026-12-11 01:37:34,417 [    INFO] [168/297] sub-3/sub-3_ses-18523060_tis-3-2_cell-c25_icephys.nwb: 3 issues
+2026-12-11 01:37:35,218 [    INFO] [169/297] sub-3/sub-3_ses-18523026_tis-3-2_cell-c21_icephys.nwb: 3 issues
+2026-12-11 01:37:36,201 [    INFO] [170/297] sub-3/sub-3_ses-18523076_tis-3-2_cell-c27_icephys.nwb: 3 issues
+2026-12-11 01:37:36,245 [    INFO] [171/297] sub-3/sub-3_ses-18523067_tis-3-2_cell-c26_icephys.nwb: 3 issues
+2026-12-11 01:37:36,610 [    INFO] [172/297] sub-3/sub-3_ses-18523071_tis-3-2_cell-c27_icephys.nwb: 3 issues
+2026-12-11 01:37:37,447 [    INFO] [173/297] sub-3/sub-3_ses-18523022_tis-3-1_cell-c20_icephys.nwb: 3 issues
+2026-12-11 01:37:37,980 [    INFO] [174/297] sub-3/sub-3_ses-18523058_tis-3-2_cell-c25_icephys.nwb: 3 issues
+2026-12-11 01:37:38,310 [    INFO] [175/297] sub-3/sub-3_ses-18523007_tis-3-1_cell-c18_icephys.nwb: 3 issues
+2026-12-11 01:37:39,783 [    INFO] [176/297] sub-3/sub-3_ses-18523030_tis-3-2_cell-c21_icephys.nwb: 4 issues
+2026-12-11 01:37:39,835 [    INFO] [177/297] sub-3/sub-3_ses-18523020_tis-3-1_cell-c20_icephys.nwb: 4 issues
+2026-12-11 01:37:40,318 [    INFO] [178/297] sub-3/sub-3_ses-18523087_tis-3-2_cell-c29_icephys.nwb: 3 issues
+2026-12-11 01:37:40,410 [    INFO] [179/297] sub-3/sub-3_ses-18523079_tis-3-2_cell-c28_icephys.nwb: 3 issues
+2026-12-11 01:37:41,050 [    INFO] [180/297] sub-3/sub-3_ses-18523028_tis-3-2_cell-c21_icephys.nwb: 3 issues
+2026-12-11 01:37:41,052 [    INFO] [181/297] sub-3/sub-3_ses-18523003_tis-3-1_cell-c18_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:37:41,080 [    INFO] [182/297] sub-3/sub-3_ses-18523084_tis-3-2_cell-c29_icephys.nwb: 3 issues
+2026-12-11 01:37:41,505 [    INFO] [183/297] sub-3/sub-3_ses-18523068_tis-3-2_cell-c26_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:37:42,665 [    INFO] [184/297] sub-3/sub-3_ses-18523077_tis-3-2_cell-c28_icephys.nwb: 3 issues
+2026-12-11 01:37:43,208 [    INFO] [185/297] sub-3/sub-3_ses-18523078_tis-3-2_cell-c28_icephys.nwb: 3 issues
+2026-12-11 01:37:44,054 [    INFO] [186/297] sub-3/sub-3_ses-18523018_tis-3-1_cell-c20_icephys.nwb: 3 issues
+2026-12-11 01:37:44,601 [    INFO] [187/297] sub-3/sub-3_ses-18523044_tis-3-2_cell-c23_icephys.nwb: 3 issues
+2026-12-11 01:37:45,410 [    INFO] [188/297] sub-3/sub-3_ses-18523074_tis-3-2_cell-c27_icephys.nwb: 3 issues
+2026-12-11 01:37:45,557 [    INFO] [189/297] sub-3/sub-3_ses-18523054_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-11 01:37:45,672 [    INFO] [190/297] sub-3/sub-3_ses-18523031_tis-3-2_cell-c21_icephys.nwb: 3 issues
+2026-12-11 01:37:46,216 [    INFO] [191/297] sub-3/sub-3_ses-18523041_tis-3-2_cell-c23_icephys.nwb: 3 issues
+2026-12-11 01:37:46,347 [    INFO] [192/297] sub-3/sub-3_ses-18523094_tis-3-2_cell-c30_icephys.nwb: 4 issues
+2026-12-11 01:37:46,779 [    INFO] [193/297] sub-3/sub-3_ses-18523053_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-11 01:37:47,172 [    INFO] [194/297] sub-3/sub-3_ses-18523017_tis-3-1_cell-c20_icephys.nwb: 3 issues
+2026-12-11 01:37:47,961 [    INFO] [195/297] sub-3/sub-3_ses-18523004_tis-3-1_cell-c18_icephys.nwb: 3 issues
+2026-12-11 01:37:48,137 [    INFO] [196/297] sub-3/sub-3_ses-18523086_tis-3-2_cell-c29_icephys.nwb: 3 issues
+2026-12-11 01:37:48,541 [    INFO] [197/297] sub-3/sub-3_ses-18523025_tis-3-2_cell-c21_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:37:49,174 [    INFO] [198/297] sub-3/sub-3_ses-18523039_tis-3-2_cell-c23_icephys.nwb: 3 issues
+2026-12-11 01:37:49,943 [    INFO] [199/297] sub-3/sub-3_ses-18523011_tis-3-1_cell-c19_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:37:50,585 [    INFO] [200/297] sub-3/sub-3_ses-18523057_tis-3-2_cell-c25_icephys.nwb: 3 issues
+2026-12-11 01:37:50,879 [    INFO] [201/297] sub-3/sub-3_ses-18523052_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-11 01:37:51,336 [    INFO] [202/297] sub-3/sub-3_ses-18523056_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-11 01:37:51,423 [    INFO] [203/297] sub-3/sub-3_ses-18523075_tis-3-2_cell-c27_icephys.nwb: 4 issues
+2026-12-11 01:37:51,689 [    INFO] [204/297] sub-3/sub-3_ses-18523072_tis-3-2_cell-c27_icephys.nwb: 3 issues
+2026-12-11 01:37:52,024 [    INFO] [205/297] sub-3/sub-3_ses-18523035_tis-3-2_cell-c22_icephys.nwb: 3 issues
+2026-12-11 01:37:53,715 [    INFO] [206/297] sub-3/sub-3_ses-18523059_tis-3-2_cell-c25_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:37:54,058 [    INFO] [207/297] sub-3/sub-3_ses-18523070_tis-3-2_cell-c27_icephys.nwb: 3 issues
+2026-12-11 01:37:54,691 [    INFO] [208/297] sub-3/sub-3_ses-18523064_tis-3-2_cell-c26_icephys.nwb: 3 issues
+2026-12-11 01:37:54,913 [    INFO] [209/297] sub-3/sub-3_ses-18523010_tis-3-1_cell-c19_icephys.nwb: 3 issues
+2026-12-11 01:37:55,012 [    INFO] [210/297] sub-3/sub-3_ses-18523009_tis-3-1_cell-c19_icephys.nwb: 3 issues
+2026-12-11 01:37:55,134 [    INFO] [211/297] sub-3/sub-3_ses-18523016_tis-3-1_cell-c20_icephys.nwb: 3 issues
+2026-12-11 01:37:56,442 [    INFO] [212/297] sub-3/sub-3_ses-18523006_tis-3-1_cell-c18_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:37:56,527 [    INFO] [213/297] sub-3/sub-3_ses-18523033_tis-3-2_cell-c22_icephys.nwb: 3 issues
+2026-12-11 01:37:56,538 [    INFO] [214/297] sub-3/sub-3_ses-18523065_tis-3-2_cell-c26_icephys.nwb: 3 issues
+2026-12-11 01:37:57,960 [    INFO] [215/297] sub-3/sub-3_ses-18523081_tis-3-2_cell-c28_icephys.nwb: 3 issues
+2026-12-11 01:37:58,570 [    INFO] [216/297] sub-3/sub-3_ses-18523082_tis-3-2_cell-c28_icephys.nwb: 3 issues
+2026-12-11 01:37:58,704 [    INFO] [217/297] sub-3/sub-3_ses-18523093_tis-3-2_cell-c30_icephys.nwb: 3 issues
+2026-12-11 01:37:59,445 [    INFO] [218/297] sub-3/sub-3_ses-18523013_tis-3-1_cell-c19_icephys.nwb: 4 issues
+2026-12-11 01:38:00,979 [    INFO] [219/297] sub-3/sub-3_ses-18523045_tis-3-2_cell-c23_icephys.nwb: 3 issues
+2026-12-11 01:38:01,652 [    INFO] [220/297] sub-3/sub-3_ses-18523055_tis-3-2_cell-c24_icephys.nwb: 4 issues
+2026-12-11 01:38:02,000 [    INFO] [221/297] sub-3/sub-3_ses-18523014_tis-3-1_cell-c19_icephys.nwb: 3 issues
+2026-12-11 01:38:02,340 [    INFO] [222/297] sub-3/sub-3_ses-18523083_tis-3-2_cell-c28_icephys.nwb: 4 issues
+2026-12-11 01:38:02,729 [    INFO] [223/297] sub-3/sub-3_ses-18523089_tis-3-2_cell-c29_icephys.nwb: 3 issues
+2026-12-11 01:38:03,195 [    INFO] [224/297] sub-3/sub-3_ses-18523038_tis-3-2_cell-c22_icephys.nwb: 3 issues
+2026-12-11 01:38:03,223 [    INFO] [225/297] sub-3/sub-3_ses-18523049_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-11 01:38:04,476 [    INFO] [226/297] sub-3/sub-3_ses-18523085_tis-3-2_cell-c29_icephys.nwb: 3 issues
+2026-12-11 01:38:04,516 [    INFO] [227/297] sub-3/sub-3_ses-18523005_tis-3-1_cell-c18_icephys.nwb: 4 issues
+2026-12-11 01:38:04,752 [    INFO] [228/297] sub-3/sub-3_ses-18523027_tis-3-2_cell-c21_icephys.nwb: 3 issues
+2026-12-11 01:38:05,273 [    INFO] [229/297] sub-3/sub-3_ses-18523048_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-11 01:38:05,423 [    INFO] [230/297] sub-3/sub-3_ses-18523091_tis-3-2_cell-c30_icephys.nwb: 3 issues
+2026-12-11 01:38:06,052 [    INFO] [231/297] sub-3/sub-3_ses-18523073_tis-3-2_cell-c27_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:38:06,999 [    INFO] [232/297] sub-3/sub-3_ses-18523051_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-11 01:38:07,617 [    INFO] [233/297] sub-3/sub-3_ses-18523069_tis-3-2_cell-c26_icephys.nwb: 3 issues
+2026-12-11 01:38:07,786 [    INFO] [234/297] sub-3/sub-3_ses-18523095_tis-3-2_cell-c30_icephys.nwb: 3 issues
+2026-12-11 01:38:08,104 [    INFO] [235/297] sub-3/sub-3_ses-18523043_tis-3-2_cell-c23_icephys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:38:08,685 [    INFO] [236/297] sub-3/sub-3_ses-18523008_tis-3-1_cell-c19_icephys.nwb: 3 issues
+2026-12-11 01:38:09,260 [    INFO] [237/297] sub-3/sub-3_ses-18523034_tis-3-2_cell-c22_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:38:09,717 [    INFO] [238/297] sub-3/sub-3_ses-18523001_tis-3-1_cell-c18_icephys.nwb: 3 issues
+2026-12-11 01:38:10,796 [    INFO] [239/297] sub-3/sub-3_ses-18523042_tis-3-2_cell-c23_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:38:10,933 [    INFO] [240/297] sub-3/sub-3_ses-18523063_tis-3-2_cell-c26_icephys.nwb: 3 issues
+2026-12-11 01:38:11,143 [    INFO] [241/297] sub-3/sub-3_ses-18523061_tis-3-2_cell-c25_icephys.nwb: 4 issues
+2026-12-11 01:38:12,518 [    INFO] [242/297] sub-3/sub-3_ses-18523029_tis-3-2_cell-c21_icephys.nwb: 3 issues
+2026-12-11 01:38:12,897 [    INFO] [243/297] sub-3/sub-3_ses-18523037_tis-3-2_cell-c22_icephys.nwb: 4 issues
+2026-12-11 01:38:13,024 [    INFO] [244/297] sub-3/sub-3_ses-18523062_tis-3-2_cell-c25_icephys.nwb: 3 issues
+2026-12-11 01:38:13,545 [    INFO] [245/297] sub-3/sub-3_ses-18523012_tis-3-1_cell-c19_icephys.nwb: 3 issues
+2026-12-11 01:38:13,852 [    INFO] [246/297] sub-3/sub-3_ses-18523032_tis-3-2_cell-c21_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:38:14,105 [    INFO] [247/297] sub-3/sub-3_ses-18523024_tis-3-2_cell-c21_icephys.nwb: 3 issues
+2026-12-11 01:38:14,817 [    INFO] [248/297] sub-3/sub-3_ses-18523047_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-11 01:38:15,526 [    INFO] [249/297] sub-3/sub-3_ses-18523019_tis-3-1_cell-c20_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:38:16,252 [    INFO] [250/297] sub-3/sub-3_ses-18523000_tis-3-1_cell-c18_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:38:16,474 [    INFO] [251/297] sub-3/sub-3_ses-18523090_tis-3-2_cell-c30_icephys.nwb: 3 issues
+2026-12-11 01:38:16,719 [    INFO] [252/297] sub-3/sub-3_ses-18523040_tis-3-2_cell-c23_icephys.nwb: 3 issues
+2026-12-11 01:38:17,199 [    INFO] [253/297] sub-3/sub-3_ses-18523092_tis-3-2_cell-c30_icephys.nwb: 3 issues
+2026-12-11 01:38:17,559 [    INFO] [254/297] sub-1/sub-1_ses-18516002_tis-1-1_icephys.nwb: 3 issues
+2026-12-11 01:38:17,645 [    INFO] [255/297] sub-1/sub-1_ses-18516004_tis-1-1_icephys.nwb: 3 issues
+2026-12-11 01:38:18,928 [    INFO] [256/297] sub-1/sub-1_ses-18516034_tis-1-2_cell-c5_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:38:19,712 [    INFO] [257/297] sub-1/sub-1_ses-18516000_tis-1-1_icephys.nwb: 3 issues
+2026-12-11 01:38:19,958 [    INFO] [258/297] sub-1/sub-1_ses-18516006_tis-1-1_icephys.nwb: 3 issues
+2026-12-11 01:38:20,108 [    INFO] [259/297] sub-1/sub-1_ses-18516019_tis-1-2_cell-c4_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:38:20,360 [    INFO] [260/297] sub-1/sub-1_ses-18516037_tis-1-2_cell-c6_icephys.nwb: 3 issues
+2026-12-11 01:38:21,439 [    INFO] [261/297] sub-1/sub-1_ses-18516014_tis-1-2_cell-c3_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:38:21,575 [    INFO] [262/297] sub-1/sub-1_ses-18516001_tis-1-1_icephys.nwb: 3 issues
+2026-12-11 01:38:21,746 [    INFO] [263/297] sub-1/sub-1_ses-18516018_tis-1-2_cell-c4_icephys.nwb: 3 issues
+2026-12-11 01:38:21,878 [    INFO] [264/297] sub-1/sub-1_ses-18516030_tis-1-2_cell-c5_icephys.nwb: 3 issues
+2026-12-11 01:38:23,349 [    INFO] [265/297] sub-1/sub-1_ses-18516021_tis-1-2_cell-c4_icephys.nwb: 3 issues
+2026-12-11 01:38:24,015 [    INFO] [266/297] sub-1/sub-1_ses-18516010_tis-1-2_cell-c3_icephys.nwb: 3 issues
+2026-12-11 01:38:24,104 [    INFO] [267/297] sub-1/sub-1_ses-18516015_tis-1-2_cell-c3_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:38:24,585 [    INFO] [268/297] sub-1/sub-1_ses-18516035_tis-1-2_icephys.nwb: 3 issues
+2026-12-11 01:38:25,294 [    INFO] [269/297] sub-1/sub-1_ses-18516036_tis-1-2_icephys.nwb: 3 issues
+2026-12-11 01:38:25,536 [    INFO] [270/297] sub-1/sub-1_ses-18516039_tis-1-2_cell-c6_icephys.nwb: 3 issues
+2026-12-11 01:38:25,897 [    INFO] [271/297] sub-1/sub-1_ses-18516011_tis-1-2_cell-c3_icephys.nwb: 3 issues
+2026-12-11 01:38:26,569 [    INFO] [272/297] sub-1/sub-1_ses-18516042_tis-1-2_cell-c6_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:38:27,025 [    INFO] [273/297] sub-1/sub-1_ses-18516007_tis-1-2_cell-c3_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:38:27,331 [    INFO] [274/297] sub-1/sub-1_ses-18516016_tis-1-2_cell-c4_icephys.nwb: 3 issues
+2026-12-11 01:38:27,639 [    INFO] [275/297] sub-1/sub-1_ses-18516005_tis-1-1_icephys.nwb: 3 issues
+2026-12-11 01:38:27,950 [    INFO] [276/297] sub-1/sub-1_ses-18516040_tis-1-2_cell-c6_icephys.nwb: 3 issues
+2026-12-11 01:38:29,231 [    INFO] [277/297] sub-1/sub-1_ses-18516009_tis-1-2_cell-c3_icephys.nwb: 3 issues
+2026-12-11 01:38:29,587 [    INFO] [278/297] sub-1/sub-1_ses-18516008_tis-1-2_cell-c3_icephys.nwb: 3 issues
+2026-12-11 01:38:29,837 [    INFO] [279/297] sub-1/sub-1_ses-18516038_tis-1-2_cell-c6_icephys.nwb: 3 issues
+2026-12-11 01:38:30,250 [    INFO] [280/297] sub-1/sub-1_ses-18516031_tis-1-2_cell-c5_icephys.nwb: 3 issues
+2026-12-11 01:38:30,626 [    INFO] [281/297] sub-1/sub-1_ses-18516020_tis-1-2_cell-c4_icephys.nwb: 3 issues
+2026-12-11 01:38:30,784 [    INFO] [282/297] sub-1/sub-1_ses-18516024_tis-1-2_cell-c4_icephys.nwb: 3 issues
+2026-12-11 01:38:30,915 [    INFO] [283/297] sub-1/sub-1_ses-18516013_tis-1-2_cell-c3_icephys.nwb: 3 issues
+2026-12-11 01:38:31,322 [    INFO] [284/297] sub-1/sub-1_ses-18516026_tis-1-2_cell-c4_icephys.nwb: 3 issues
+2026-12-11 01:38:31,927 [    INFO] [285/297] sub-1/sub-1_ses-18516023_tis-1-2_cell-c4_icephys.nwb: 3 issues
+2026-12-11 01:38:32,658 [    INFO] [286/297] sub-1/sub-1_ses-18516028_tis-1-2_cell-c5_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-11 01:38:33,107 [    INFO] [287/297] sub-1/sub-1_ses-18516017_tis-1-2_cell-c4_icephys.nwb: 3 issues
+2026-12-11 01:38:33,116 [    INFO] [288/297] sub-1/sub-1_ses-18516027_tis-1-2_cell-c5_icephys.nwb: 3 issues
+2026-12-11 01:38:33,617 [    INFO] [289/297] sub-1/sub-1_ses-18516033_tis-1-2_cell-c5_icephys.nwb: 3 issues
+2026-12-11 01:38:34,387 [    INFO] [290/297] sub-1/sub-1_ses-18516003_tis-1-1_icephys.nwb: 3 issues
+2026-12-11 01:38:34,456 [    INFO] [291/297] sub-1/sub-1_ses-18516022_tis-1-2_cell-c4_icephys.nwb: 3 issues
+2026-12-11 01:38:35,179 [    INFO] [292/297] sub-1/sub-1_ses-18516032_tis-1-2_cell-c5_icephys.nwb: 3 issues
+2026-12-11 01:38:35,492 [    INFO] [293/297] sub-1/sub-1_ses-18516043_tis-1-2_cell-c6_icephys.nwb: 3 issues
+2026-12-11 01:38:36,099 [    INFO] [294/297] sub-1/sub-1_ses-18516025_tis-1-2_cell-c4_icephys.nwb: 3 issues
+2026-12-11 01:38:36,585 [    INFO] [295/297] sub-1/sub-1_ses-18516012_tis-1-2_cell-c3_icephys.nwb: 3 issues
+2026-12-11 01:38:36,736 [    INFO] [296/297] sub-1/sub-1_ses-18516041_tis-1-2_cell-c6_icephys.nwb: 3 issues
+2026-12-11 01:38:37,391 [    INFO] [297/297] sub-1/sub-1_ses-18516029_tis-1-2_cell-c5_icephys.nwb: 3 issues
+2026-12-11 01:38:39,038 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1214
+By severity:
+  ERROR: 594
+  WARNING: 323
+  INFO: 297
+By validator:
+  nwbinspector: 917
+  dandi: 297
+By standard:
+  N/A: 917
+  DANDI-LAYOUT: 297
+2026-12-11 01:38:39,039 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.11-01.36.00Z-3861.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-11 01:38:39,814 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.11-01.38.39Z-68359.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000012/000012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000012/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-11T01:38:43+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0: dandi validate (streaming) of Dandiset 000012 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000012 --output ./derivatives bash './code/run.sh' '.' '000012' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000012/draft/dandiset.yaml?versionId=xlCX.NGI1a5x9N3WADypKmrF21haesaf'
+Log files location: ./logs/duct_
+Wall Clock Time: 168.830 sec
+Memory Peak Usage (RSS): 2.5 GB
+Memory Average Usage (RSS): 2.2 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 352.1 GB
+Memory Peak Percentage: 13.90%
+Memory Average Percentage: 12.08%
+CPU Peak Usage: 515.50%
+Average CPU Usage: 205.14%
+
