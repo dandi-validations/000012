@@ -1,0 +1,426 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-26 13:32:11,586 [    INFO] Validating 297 files
+2026-12-26 13:32:22,247 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:32:22,388 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:32:22,503 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:32:22,735 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:32:23,057 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:32:23,663 [    INFO] [1/297] sub-4/sub-4_ses-18531002_tis-4-1_cell-c38_icephys.nwb: 3 issues
+2026-12-26 13:32:23,753 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:32:23,838 [    INFO] [2/297] sub-4/sub-4_ses-18531052_tis-4-2_cell-c45_icephys.nwb: 3 issues
+2026-12-26 13:32:24,034 [    INFO] [3/297] sub-4/sub-4_ses-18530002_tis-4-1_cell-c32_icephys.nwb: 3 issues
+2026-12-26 13:32:24,032 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:32:24,040 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:32:24,111 [    INFO] [4/297] sub-4/sub-4_ses-18530010_tis-4-1_cell-c34_icephys.nwb: 3 issues
+2026-12-26 13:32:24,306 [    INFO] [5/297] sub-4/sub-4_ses-18530018_tis-4-1_cell-c35_icephys.nwb: 3 issues
+2026-12-26 13:32:25,581 [    INFO] [6/297] sub-4/sub-4_ses-18531033_tis-4-2_cell-c42_icephys.nwb: 3 issues
+2026-12-26 13:32:25,792 [    INFO] [7/297] sub-4/sub-4_ses-18531050_tis-4-2_cell-c44_icephys.nwb: 4 issues
+2026-12-26 13:32:26,054 [    INFO] [8/297] sub-4/sub-4_ses-18531036_tis-4-2_cell-c42_icephys.nwb: 4 issues
+2026-12-26 13:32:26,203 [    INFO] [9/297] sub-4/sub-4_ses-18530017_tis-4-1_cell-c35_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:32:26,350 [    INFO] [10/297] sub-4/sub-4_ses-18530015_tis-4-1_cell-c35_icephys.nwb: 3 issues
+2026-12-26 13:32:29,038 [    INFO] [11/297] sub-4/sub-4_ses-18531039_tis-4-2_cell-c43_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:32:29,092 [    INFO] [12/297] sub-4/sub-4_ses-18531005_tis-4-2_cell-c39_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:32:29,381 [    INFO] [13/297] sub-4/sub-4_ses-18531015_tis-4-2_cell-c40_icephys.nwb: 3 issues
+2026-12-26 13:32:30,045 [    INFO] [14/297] sub-4/sub-4_ses-18531019_tis-4-2_cell-c40_icephys.nwb: 3 issues
+2026-12-26 13:32:30,103 [    INFO] [15/297] sub-4/sub-4_ses-18531042_tis-4-2_cell-c43_icephys.nwb: 3 issues
+2026-12-26 13:32:30,540 [    INFO] [16/297] sub-4/sub-4_ses-18530012_tis-4-1_cell-c34_icephys.nwb: 3 issues
+2026-12-26 13:32:30,903 [    INFO] [17/297] sub-4/sub-4_ses-18530032_tis-4-1_cell-c37_icephys.nwb: 3 issues
+2026-12-26 13:32:31,183 [    INFO] [18/297] sub-4/sub-4_ses-18531022_tis-4-2_cell-c40_icephys.nwb: 4 issues
+2026-12-26 13:32:32,387 [    INFO] [19/297] sub-4/sub-4_ses-18531034_tis-4-2_cell-c42_icephys.nwb: 3 issues
+2026-12-26 13:32:34,135 [    INFO] [20/297] sub-4/sub-4_ses-18531054_tis-4-2_cell-c45_icephys.nwb: 3 issues
+2026-12-26 13:32:34,145 [    INFO] [21/297] sub-4/sub-4_ses-18531038_tis-4-2_cell-c43_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:32:34,324 [    INFO] [22/297] sub-4/sub-4_ses-18531023_tis-4-2_cell-c41_icephys.nwb: 3 issues
+2026-12-26 13:32:34,879 [    INFO] [23/297] sub-4/sub-4_ses-18531028_tis-4-2_cell-c41_icephys.nwb: 3 issues
+2026-12-26 13:32:34,932 [    INFO] [24/297] sub-4/sub-4_ses-18531011_tis-4-2_icephys.nwb: 3 issues
+2026-12-26 13:32:34,986 [    INFO] [25/297] sub-4/sub-4_ses-18530008_tis-4-1_cell-c34_icephys.nwb: 3 issues
+2026-12-26 13:32:35,092 [    INFO] [26/297] sub-4/sub-4_ses-18530029_tis-4-1_cell-c37_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:32:35,614 [    INFO] [27/297] sub-4/sub-4_ses-18530023_tis-4-1_cell-c36_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:32:37,972 [    INFO] [28/297] sub-4/sub-4_ses-18531045_tis-4-2_cell-c44_icephys.nwb: 3 issues
+2026-12-26 13:32:38,091 [    INFO] [29/297] sub-4/sub-4_ses-18531024_tis-4-2_cell-c41_icephys.nwb: 3 issues
+2026-12-26 13:32:38,575 [    INFO] [30/297] sub-4/sub-4_ses-18531031_tis-4-2_cell-c42_icephys.nwb: 3 issues
+2026-12-26 13:32:38,634 [    INFO] [31/297] sub-4/sub-4_ses-18530027_tis-4-1_cell-c36_icephys.nwb: 3 issues
+2026-12-26 13:32:38,849 [    INFO] [32/297] sub-4/sub-4_ses-18531053_tis-4-2_cell-c45_icephys.nwb: 3 issues
+2026-12-26 13:32:39,018 [    INFO] [33/297] sub-4/sub-4_ses-18531004_tis-4-1_cell-c38_icephys.nwb: 3 issues
+2026-12-26 13:32:40,123 [    INFO] [34/297] sub-4/sub-4_ses-18531043_tis-4-2_cell-c43_icephys.nwb: 3 issues
+2026-12-26 13:32:41,004 [    INFO] [35/297] sub-4/sub-4_ses-18530020_tis-4-1_cell-c35_icephys.nwb: 3 issues
+2026-12-26 13:32:41,290 [    INFO] [36/297] sub-4/sub-4_ses-18530013_tis-4-1_cell-c34_icephys.nwb: 3 issues
+2026-12-26 13:32:41,623 [    INFO] [37/297] sub-4/sub-4_ses-18530021_tis-4-1_cell-c35_icephys.nwb: 3 issues
+2026-12-26 13:32:41,975 [    INFO] [38/297] sub-4/sub-4_ses-18531010_tis-4-2_icephys.nwb: 3 issues
+2026-12-26 13:32:43,331 [    INFO] [39/297] sub-4/sub-4_ses-18530006_tis-4-1_cell-c32_icephys.nwb: 3 issues
+2026-12-26 13:32:43,764 [    INFO] [40/297] sub-4/sub-4_ses-18531003_tis-4-1_cell-c38_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:32:44,353 [    INFO] [41/297] sub-4/sub-4_ses-18530028_tis-4-1_cell-c37_icephys.nwb: 3 issues
+2026-12-26 13:32:44,707 [    INFO] [42/297] sub-4/sub-4_ses-18530019_tis-4-1_cell-c35_icephys.nwb: 3 issues
+2026-12-26 13:32:44,799 [    INFO] [43/297] sub-4/sub-4_ses-18531040_tis-4-2_cell-c43_icephys.nwb: 3 issues
+2026-12-26 13:32:45,226 [    INFO] [44/297] sub-4/sub-4_ses-18531014_tis-4-2_icephys.nwb: 4 issues
+2026-12-26 13:32:47,009 [    INFO] [45/297] sub-4/sub-4_ses-18530005_tis-4-1_cell-c32_icephys.nwb: 4 issues
+2026-12-26 13:32:47,043 [    INFO] [46/297] sub-4/sub-4_ses-18531016_tis-4-2_cell-c40_icephys.nwb: 3 issues
+2026-12-26 13:32:47,658 [    INFO] [47/297] sub-4/sub-4_ses-18531029_tis-4-2_cell-c41_icephys.nwb: 4 issues
+2026-12-26 13:32:47,674 [    INFO] [48/297] sub-4/sub-4_ses-18530031_tis-4-1_cell-c37_icephys.nwb: 3 issues
+2026-12-26 13:32:48,681 [    INFO] [49/297] sub-4/sub-4_ses-18530004_tis-4-1_cell-c32_icephys.nwb: 3 issues
+2026-12-26 13:32:49,989 [    INFO] [50/297] sub-4/sub-4_ses-18531035_tis-4-2_cell-c42_icephys.nwb: 3 issues
+2026-12-26 13:32:50,335 [    INFO] [51/297] sub-4/sub-4_ses-18531020_tis-4-2_cell-c40_icephys.nwb: 3 issues
+2026-12-26 13:32:50,408 [    INFO] [52/297] sub-4/sub-4_ses-18531013_tis-4-2_icephys.nwb: 3 issues
+2026-12-26 13:32:50,922 [    INFO] [53/297] sub-4/sub-4_ses-18531032_tis-4-2_cell-c42_icephys.nwb: 3 issues
+2026-12-26 13:32:51,342 [    INFO] [54/297] sub-4/sub-4_ses-18531018_tis-4-2_cell-c40_icephys.nwb: 3 issues
+2026-12-26 13:32:51,343 [    INFO] [55/297] sub-4/sub-4_ses-18531048_tis-4-2_cell-c44_icephys.nwb: 3 issues
+2026-12-26 13:32:51,533 [    INFO] [56/297] sub-4/sub-4_ses-18530016_tis-4-1_cell-c35_icephys.nwb: 3 issues
+2026-12-26 13:32:53,413 [    INFO] [57/297] sub-4/sub-4_ses-18531009_tis-4-2_icephys.nwb: 3 issues
+2026-12-26 13:32:54,086 [    INFO] [58/297] sub-4/sub-4_ses-18530034_tis-4-1_cell-c37_icephys.nwb: 4 issues
+2026-12-26 13:32:54,224 [    INFO] [59/297] sub-4/sub-4_ses-18531017_tis-4-2_cell-c40_icephys.nwb: 3 issues
+2026-12-26 13:32:54,308 [    INFO] [60/297] sub-4/sub-4_ses-18531041_tis-4-2_cell-c43_icephys.nwb: 3 issues
+2026-12-26 13:32:54,590 [    INFO] [61/297] sub-4/sub-4_ses-18531027_tis-4-2_cell-c41_icephys.nwb: 3 issues
+2026-12-26 13:32:55,132 [    INFO] [62/297] sub-4/sub-4_ses-18530025_tis-4-1_cell-c36_icephys.nwb: 3 issues
+2026-12-26 13:32:55,451 [    INFO] [63/297] sub-4/sub-4_ses-18530024_tis-4-1_cell-c36_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:32:56,196 [    INFO] [64/297] sub-4/sub-4_ses-18531000_tis-4-1_cell-c38_icephys.nwb: 3 issues
+2026-12-26 13:32:56,721 [    INFO] [65/297] sub-4/sub-4_ses-18531055_tis-4-2_cell-c45_icephys.nwb: 3 issues
+2026-12-26 13:32:57,873 [    INFO] [66/297] sub-4/sub-4_ses-18531006_tis-4-2_icephys.nwb: 3 issues
+2026-12-26 13:32:58,116 [    INFO] [67/297] sub-4/sub-4_ses-18531007_tis-4-2_icephys.nwb: 3 issues
+2026-12-26 13:32:58,258 [    INFO] [68/297] sub-4/sub-4_ses-18530033_tis-4-1_cell-c37_icephys.nwb: 3 issues
+2026-12-26 13:32:58,306 [    INFO] [69/297] sub-4/sub-4_ses-18530009_tis-4-1_cell-c34_icephys.nwb: 3 issues
+2026-12-26 13:32:58,622 [    INFO] [70/297] sub-4/sub-4_ses-18531008_tis-4-2_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:32:59,946 [    INFO] [71/297] sub-4/sub-4_ses-18530007_tis-4-1_cell-c34_icephys.nwb: 3 issues
+2026-12-26 13:33:01,052 [    INFO] [72/297] sub-4/sub-4_ses-18530003_tis-4-1_cell-c32_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:33:01,898 [    INFO] [73/297] sub-4/sub-4_ses-18531037_tis-4-2_cell-c43_icephys.nwb: 3 issues
+2026-12-26 13:33:02,004 [    INFO] [74/297] sub-4/sub-4_ses-18531001_tis-4-1_cell-c38_icephys.nwb: 3 issues
+2026-12-26 13:33:02,272 [    INFO] [75/297] sub-4/sub-4_ses-18531044_tis-4-2_cell-c43_icephys.nwb: 4 issues
+2026-12-26 13:33:02,961 [    INFO] [76/297] sub-4/sub-4_ses-18531026_tis-4-2_cell-c41_icephys.nwb: 3 issues
+2026-12-26 13:33:03,092 [    INFO] [77/297] sub-4/sub-4_ses-18530011_tis-4-1_cell-c34_icephys.nwb: 3 issues
+2026-12-26 13:33:03,550 [    INFO] [78/297] sub-4/sub-4_ses-18530022_tis-4-1_cell-c35_icephys.nwb: 4 issues
+2026-12-26 13:33:03,563 [    INFO] [79/297] sub-4/sub-4_ses-18531046_tis-4-2_cell-c44_icephys.nwb: 3 issues
+2026-12-26 13:33:06,182 [    INFO] [80/297] sub-4/sub-4_ses-18530026_tis-4-1_cell-c36_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:33:06,503 [    INFO] [81/297] sub-4/sub-4_ses-18531030_tis-4-2_cell-c42_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:33:06,677 [    INFO] [82/297] sub-4/sub-4_ses-18530001_tis-4-1_cell-c32_icephys.nwb: 3 issues
+2026-12-26 13:33:07,378 [    INFO] [83/297] sub-4/sub-4_ses-18530014_tis-4-1_cell-c34_icephys.nwb: 4 issues
+2026-12-26 13:33:07,873 [    INFO] [84/297] sub-4/sub-4_ses-18530030_tis-4-1_cell-c37_icephys.nwb: 3 issues
+2026-12-26 13:33:07,941 [    INFO] [85/297] sub-4/sub-4_ses-18531056_tis-4-2_cell-c45_icephys.nwb: 4 issues
+2026-12-26 13:33:08,501 [    INFO] [86/297] sub-4/sub-4_ses-18531047_tis-4-2_cell-c44_icephys.nwb: 3 issues
+2026-12-26 13:33:08,941 [    INFO] [87/297] sub-4/sub-4_ses-18531021_tis-4-2_cell-c40_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:33:10,592 [    INFO] [88/297] sub-4/sub-4_ses-18531051_tis-4-2_cell-c45_icephys.nwb: 3 issues
+2026-12-26 13:33:11,257 [    INFO] [89/297] sub-4/sub-4_ses-18531049_tis-4-2_cell-c44_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:33:11,907 [    INFO] [90/297] sub-3/sub-3_ses-18523033_tis-3-2_cell-c22_icephys.nwb: 3 issues
+2026-12-26 13:33:11,942 [    INFO] [91/297] sub-3/sub-3_ses-18523067_tis-3-2_cell-c26_icephys.nwb: 3 issues
+2026-12-26 13:33:12,383 [    INFO] [92/297] sub-3/sub-3_ses-18523080_tis-3-2_cell-c28_icephys.nwb: 3 issues
+2026-12-26 13:33:12,502 [    INFO] [93/297] sub-4/sub-4_ses-18531025_tis-4-2_cell-c41_icephys.nwb: 3 issues
+2026-12-26 13:33:12,655 [    INFO] [94/297] sub-4/sub-4_ses-18531012_tis-4-2_icephys.nwb: 3 issues
+2026-12-26 13:33:14,354 [    INFO] [95/297] sub-3/sub-3_ses-18523010_tis-3-1_cell-c19_icephys.nwb: 3 issues
+2026-12-26 13:33:14,398 [    INFO] [96/297] sub-3/sub-3_ses-18523005_tis-3-1_cell-c18_icephys.nwb: 4 issues
+2026-12-26 13:33:15,309 [    INFO] [97/297] sub-3/sub-3_ses-18523073_tis-3-2_cell-c27_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:33:15,990 [    INFO] [98/297] sub-3/sub-3_ses-18523063_tis-3-2_cell-c26_icephys.nwb: 3 issues
+2026-12-26 13:33:16,557 [    INFO] [99/297] sub-3/sub-3_ses-18523030_tis-3-2_cell-c21_icephys.nwb: 4 issues
+2026-12-26 13:33:17,148 [    INFO] [100/297] sub-3/sub-3_ses-18523036_tis-3-2_cell-c22_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:33:17,492 [    INFO] [101/297] sub-3/sub-3_ses-18523060_tis-3-2_cell-c25_icephys.nwb: 3 issues
+2026-12-26 13:33:17,499 [    INFO] [102/297] sub-3/sub-3_ses-18523001_tis-3-1_cell-c18_icephys.nwb: 3 issues
+2026-12-26 13:33:17,929 [    INFO] [103/297] sub-3/sub-3_ses-18523007_tis-3-1_cell-c18_icephys.nwb: 3 issues
+2026-12-26 13:33:19,025 [    INFO] [104/297] sub-3/sub-3_ses-18523048_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-26 13:33:19,789 [    INFO] [105/297] sub-3/sub-3_ses-18523091_tis-3-2_cell-c30_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:33:20,427 [    INFO] [106/297] sub-3/sub-3_ses-18523057_tis-3-2_cell-c25_icephys.nwb: 3 issues
+2026-12-26 13:33:20,431 [    INFO] [107/297] sub-3/sub-3_ses-18523075_tis-3-2_cell-c27_icephys.nwb: 4 issues
+2026-12-26 13:33:21,141 [    INFO] [108/297] sub-3/sub-3_ses-18523044_tis-3-2_cell-c23_icephys.nwb: 3 issues
+2026-12-26 13:33:21,593 [    INFO] [109/297] sub-3/sub-3_ses-18523011_tis-3-1_cell-c19_icephys.nwb: 3 issues
+2026-12-26 13:33:21,677 [    INFO] [110/297] sub-3/sub-3_ses-18523049_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-26 13:33:23,164 [    INFO] [111/297] sub-3/sub-3_ses-18523037_tis-3-2_cell-c22_icephys.nwb: 4 issues
+2026-12-26 13:33:23,517 [    INFO] [112/297] sub-3/sub-3_ses-18523072_tis-3-2_cell-c27_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:33:24,045 [    INFO] [113/297] sub-3/sub-3_ses-18523024_tis-3-2_cell-c21_icephys.nwb: 3 issues
+2026-12-26 13:33:24,611 [    INFO] [114/297] sub-3/sub-3_ses-18523071_tis-3-2_cell-c27_icephys.nwb: 3 issues
+2026-12-26 13:33:24,995 [    INFO] [115/297] sub-3/sub-3_ses-18523079_tis-3-2_cell-c28_icephys.nwb: 3 issues
+2026-12-26 13:33:26,928 [    INFO] [116/297] sub-3/sub-3_ses-18523003_tis-3-1_cell-c18_icephys.nwb: 3 issues
+2026-12-26 13:33:27,164 [    INFO] [117/297] sub-3/sub-3_ses-18523023_tis-3-1_cell-c20_icephys.nwb: 3 issues
+2026-12-26 13:33:27,931 [    INFO] [118/297] sub-3/sub-3_ses-18523093_tis-3-2_cell-c30_icephys.nwb: 3 issues
+2026-12-26 13:33:28,135 [    INFO] [119/297] sub-3/sub-3_ses-18523028_tis-3-2_cell-c21_icephys.nwb: 3 issues
+2026-12-26 13:33:28,446 [    INFO] [120/297] sub-3/sub-3_ses-18523022_tis-3-1_cell-c20_icephys.nwb: 3 issues
+2026-12-26 13:33:28,477 [    INFO] [121/297] sub-3/sub-3_ses-18523086_tis-3-2_cell-c29_icephys.nwb: 3 issues
+2026-12-26 13:33:28,574 [    INFO] [122/297] sub-3/sub-3_ses-18523078_tis-3-2_cell-c28_icephys.nwb: 3 issues
+2026-12-26 13:33:29,223 [    INFO] [123/297] sub-3/sub-3_ses-18523032_tis-3-2_cell-c21_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:33:29,781 [    INFO] [124/297] sub-3/sub-3_ses-18523008_tis-3-1_cell-c19_icephys.nwb: 3 issues
+2026-12-26 13:33:32,285 [    INFO] [125/297] sub-3/sub-3_ses-18523082_tis-3-2_cell-c28_icephys.nwb: 3 issues
+2026-12-26 13:33:32,450 [    INFO] [126/297] sub-3/sub-3_ses-18523053_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-26 13:33:32,632 [    INFO] [127/297] sub-3/sub-3_ses-18523016_tis-3-1_cell-c20_icephys.nwb: 3 issues
+2026-12-26 13:33:32,925 [    INFO] [128/297] sub-3/sub-3_ses-18523020_tis-3-1_cell-c20_icephys.nwb: 4 issues
+2026-12-26 13:33:33,013 [    INFO] [129/297] sub-3/sub-3_ses-18523056_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-26 13:33:34,175 [    INFO] [130/297] sub-3/sub-3_ses-18523076_tis-3-2_cell-c27_icephys.nwb: 3 issues
+2026-12-26 13:33:34,604 [    INFO] [131/297] sub-3/sub-3_ses-18523014_tis-3-1_cell-c19_icephys.nwb: 3 issues
+2026-12-26 13:33:34,687 [    INFO] [132/297] sub-3/sub-3_ses-18523061_tis-3-2_cell-c25_icephys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:33:36,308 [    INFO] [133/297] sub-3/sub-3_ses-18523015_tis-3-1_cell-c20_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:33:36,462 [    INFO] [134/297] sub-3/sub-3_ses-18523070_tis-3-2_cell-c27_icephys.nwb: 3 issues
+2026-12-26 13:33:37,439 [    INFO] [135/297] sub-3/sub-3_ses-18523019_tis-3-1_cell-c20_icephys.nwb: 3 issues
+2026-12-26 13:33:37,682 [    INFO] [136/297] sub-3/sub-3_ses-18523074_tis-3-2_cell-c27_icephys.nwb: 3 issues
+2026-12-26 13:33:38,077 [    INFO] [137/297] sub-3/sub-3_ses-18523052_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-26 13:33:38,455 [    INFO] [138/297] sub-3/sub-3_ses-18523055_tis-3-2_cell-c24_icephys.nwb: 4 issues
+2026-12-26 13:33:38,565 [    INFO] [139/297] sub-3/sub-3_ses-18523062_tis-3-2_cell-c25_icephys.nwb: 3 issues
+2026-12-26 13:33:39,414 [    INFO] [140/297] sub-3/sub-3_ses-18523029_tis-3-2_cell-c21_icephys.nwb: 3 issues
+2026-12-26 13:33:39,506 [    INFO] [141/297] sub-3/sub-3_ses-18523069_tis-3-2_cell-c26_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:33:40,331 [    INFO] [142/297] sub-3/sub-3_ses-18523046_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-26 13:33:41,610 [    INFO] [143/297] sub-3/sub-3_ses-18523041_tis-3-2_cell-c23_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:33:41,799 [    INFO] [144/297] sub-3/sub-3_ses-18523000_tis-3-1_cell-c18_icephys.nwb: 3 issues
+2026-12-26 13:33:42,084 [    INFO] [145/297] sub-3/sub-3_ses-18523026_tis-3-2_cell-c21_icephys.nwb: 3 issues
+2026-12-26 13:33:42,608 [    INFO] [146/297] sub-3/sub-3_ses-18523018_tis-3-1_cell-c20_icephys.nwb: 3 issues
+2026-12-26 13:33:42,938 [    INFO] [147/297] sub-3/sub-3_ses-18523034_tis-3-2_cell-c22_icephys.nwb: 3 issues
+2026-12-26 13:33:43,005 [    INFO] [148/297] sub-3/sub-3_ses-18523004_tis-3-1_cell-c18_icephys.nwb: 3 issues
+2026-12-26 13:33:43,225 [    INFO] [149/297] sub-3/sub-3_ses-18523027_tis-3-2_cell-c21_icephys.nwb: 3 issues
+2026-12-26 13:33:43,627 [    INFO] [150/297] sub-3/sub-3_ses-18523035_tis-3-2_cell-c22_icephys.nwb: 3 issues
+2026-12-26 13:33:45,698 [    INFO] [151/297] sub-3/sub-3_ses-18523009_tis-3-1_cell-c19_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:33:45,917 [    INFO] [152/297] sub-3/sub-3_ses-18523039_tis-3-2_cell-c23_icephys.nwb: 3 issues
+2026-12-26 13:33:46,415 [    INFO] [153/297] sub-3/sub-3_ses-18523085_tis-3-2_cell-c29_icephys.nwb: 3 issues
+2026-12-26 13:33:46,753 [    INFO] [154/297] sub-3/sub-3_ses-18523013_tis-3-1_cell-c19_icephys.nwb: 4 issues
+2026-12-26 13:33:46,845 [    INFO] [155/297] sub-3/sub-3_ses-18523081_tis-3-2_cell-c28_icephys.nwb: 3 issues
+2026-12-26 13:33:47,649 [    INFO] [156/297] sub-3/sub-3_ses-18523042_tis-3-2_cell-c23_icephys.nwb: 3 issues
+2026-12-26 13:33:48,207 [    INFO] [157/297] sub-3/sub-3_ses-18523095_tis-3-2_cell-c30_icephys.nwb: 3 issues
+2026-12-26 13:33:48,483 [    INFO] [158/297] sub-3/sub-3_ses-18523050_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-26 13:33:50,024 [    INFO] [159/297] sub-3/sub-3_ses-18523054_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-26 13:33:51,102 [    INFO] [160/297] sub-3/sub-3_ses-18523047_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-26 13:33:51,114 [    INFO] [161/297] sub-3/sub-3_ses-18523025_tis-3-2_cell-c21_icephys.nwb: 3 issues
+2026-12-26 13:33:51,331 [    INFO] [162/297] sub-3/sub-3_ses-18523065_tis-3-2_cell-c26_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:33:51,846 [    INFO] [163/297] sub-3/sub-3_ses-18523006_tis-3-1_cell-c18_icephys.nwb: 3 issues
+2026-12-26 13:33:51,864 [    INFO] [164/297] sub-3/sub-3_ses-18523077_tis-3-2_cell-c28_icephys.nwb: 3 issues
+2026-12-26 13:33:52,088 [    INFO] [165/297] sub-3/sub-3_ses-18523058_tis-3-2_cell-c25_icephys.nwb: 3 issues
+2026-12-26 13:33:52,151 [    INFO] [166/297] sub-3/sub-3_ses-18523092_tis-3-2_cell-c30_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:33:55,412 [    INFO] [167/297] sub-3/sub-3_ses-18523084_tis-3-2_cell-c29_icephys.nwb: 3 issues
+2026-12-26 13:33:55,429 [    INFO] [168/297] sub-3/sub-3_ses-18523043_tis-3-2_cell-c23_icephys.nwb: 4 issues
+2026-12-26 13:33:55,435 [    INFO] [169/297] sub-3/sub-3_ses-18523087_tis-3-2_cell-c29_icephys.nwb: 3 issues
+2026-12-26 13:33:55,447 [    INFO] [170/297] sub-3/sub-3_ses-18523088_tis-3-2_cell-c29_icephys.nwb: 3 issues
+2026-12-26 13:33:55,476 [    INFO] [171/297] sub-3/sub-3_ses-18523002_tis-3-1_cell-c18_icephys.nwb: 3 issues
+2026-12-26 13:33:56,618 [    INFO] [172/297] sub-3/sub-3_ses-18523045_tis-3-2_cell-c23_icephys.nwb: 3 issues
+2026-12-26 13:33:57,350 [    INFO] [173/297] sub-3/sub-3_ses-18523083_tis-3-2_cell-c28_icephys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:33:58,120 [    INFO] [174/297] sub-3/sub-3_ses-18523051_tis-3-2_cell-c24_icephys.nwb: 3 issues
+2026-12-26 13:33:58,201 [    INFO] [175/297] sub-3/sub-3_ses-18523089_tis-3-2_cell-c29_icephys.nwb: 3 issues
+2026-12-26 13:33:58,710 [    INFO] [176/297] sub-3/sub-3_ses-18523040_tis-3-2_cell-c23_icephys.nwb: 3 issues
+2026-12-26 13:33:59,866 [    INFO] [177/297] sub-3/sub-3_ses-18523021_tis-3-1_cell-c20_icephys.nwb: 3 issues
+2026-12-26 13:34:00,192 [    INFO] [178/297] sub-3/sub-3_ses-18523017_tis-3-1_cell-c20_icephys.nwb: 3 issues
+2026-12-26 13:34:00,692 [    INFO] [179/297] sub-3/sub-3_ses-18523066_tis-3-2_cell-c26_icephys.nwb: 3 issues
+2026-12-26 13:34:00,908 [    INFO] [180/297] sub-3/sub-3_ses-18523038_tis-3-2_cell-c22_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:01,042 [    INFO] [181/297] sub-3/sub-3_ses-18523090_tis-3-2_cell-c30_icephys.nwb: 3 issues
+2026-12-26 13:34:01,658 [    INFO] [182/297] sub-3/sub-3_ses-18523064_tis-3-2_cell-c26_icephys.nwb: 3 issues
+2026-12-26 13:34:02,085 [    INFO] [183/297] sub-3/sub-3_ses-18523031_tis-3-2_cell-c21_icephys.nwb: 3 issues
+2026-12-26 13:34:03,277 [    INFO] [184/297] sub-3/sub-3_ses-18523059_tis-3-2_cell-c25_icephys.nwb: 3 issues
+2026-12-26 13:34:04,197 [    INFO] [185/297] sub-3/sub-3_ses-18523068_tis-3-2_cell-c26_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:04,805 [    INFO] [186/297] sub-1/sub-1_ses-18516007_tis-1-2_cell-c3_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:05,130 [    INFO] [187/297] sub-1/sub-1_ses-18516017_tis-1-2_cell-c4_icephys.nwb: 3 issues
+2026-12-26 13:34:05,562 [    INFO] [188/297] sub-3/sub-3_ses-18523012_tis-3-1_cell-c19_icephys.nwb: 3 issues
+2026-12-26 13:34:05,645 [    INFO] [189/297] sub-1/sub-1_ses-18516038_tis-1-2_cell-c6_icephys.nwb: 3 issues
+2026-12-26 13:34:05,762 [    INFO] [190/297] sub-1/sub-1_ses-18516024_tis-1-2_cell-c4_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:05,941 [    INFO] [191/297] sub-1/sub-1_ses-18516027_tis-1-2_cell-c5_icephys.nwb: 3 issues
+2026-12-26 13:34:06,409 [    INFO] [192/297] sub-3/sub-3_ses-18523094_tis-3-2_cell-c30_icephys.nwb: 4 issues
+2026-12-26 13:34:07,102 [    INFO] [193/297] sub-1/sub-1_ses-18516008_tis-1-2_cell-c3_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:09,768 [    INFO] [194/297] sub-1/sub-1_ses-18516037_tis-1-2_cell-c6_icephys.nwb: 3 issues
+2026-12-26 13:34:09,818 [    INFO] [195/297] sub-1/sub-1_ses-18516021_tis-1-2_cell-c4_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:10,179 [    INFO] [196/297] sub-1/sub-1_ses-18516035_tis-1-2_icephys.nwb: 3 issues
+2026-12-26 13:34:10,380 [    INFO] [197/297] sub-1/sub-1_ses-18516025_tis-1-2_cell-c4_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:10,395 [    INFO] [198/297] sub-1/sub-1_ses-18516001_tis-1-1_icephys.nwb: 3 issues
+2026-12-26 13:34:10,890 [    INFO] [199/297] sub-1/sub-1_ses-18516019_tis-1-2_cell-c4_icephys.nwb: 3 issues
+2026-12-26 13:34:11,009 [    INFO] [200/297] sub-1/sub-1_ses-18516018_tis-1-2_cell-c4_icephys.nwb: 3 issues
+2026-12-26 13:34:11,191 [    INFO] [201/297] sub-1/sub-1_ses-18516014_tis-1-2_cell-c3_icephys.nwb: 3 issues
+2026-12-26 13:34:13,689 [    INFO] [202/297] sub-1/sub-1_ses-18516039_tis-1-2_cell-c6_icephys.nwb: 3 issues
+2026-12-26 13:34:14,263 [    INFO] [203/297] sub-1/sub-1_ses-18516020_tis-1-2_cell-c4_icephys.nwb: 3 issues
+2026-12-26 13:34:14,791 [    INFO] [204/297] sub-1/sub-1_ses-18516022_tis-1-2_cell-c4_icephys.nwb: 3 issues
+2026-12-26 13:34:14,882 [    INFO] [205/297] sub-1/sub-1_ses-18516036_tis-1-2_icephys.nwb: 3 issues
+2026-12-26 13:34:15,244 [    INFO] [206/297] sub-1/sub-1_ses-18516032_tis-1-2_cell-c5_icephys.nwb: 3 issues
+2026-12-26 13:34:15,602 [    INFO] [207/297] sub-1/sub-1_ses-18516004_tis-1-1_icephys.nwb: 3 issues
+2026-12-26 13:34:15,723 [    INFO] [208/297] sub-1/sub-1_ses-18516031_tis-1-2_cell-c5_icephys.nwb: 3 issues
+2026-12-26 13:34:16,540 [    INFO] [209/297] sub-1/sub-1_ses-18516015_tis-1-2_cell-c3_icephys.nwb: 3 issues
+2026-12-26 13:34:17,131 [    INFO] [210/297] sub-1/sub-1_ses-18516012_tis-1-2_cell-c3_icephys.nwb: 3 issues
+2026-12-26 13:34:18,450 [    INFO] [211/297] sub-1/sub-1_ses-18516034_tis-1-2_cell-c5_icephys.nwb: 3 issues
+2026-12-26 13:34:19,170 [    INFO] [212/297] sub-1/sub-1_ses-18516023_tis-1-2_cell-c4_icephys.nwb: 3 issues
+2026-12-26 13:34:19,194 [    INFO] [213/297] sub-1/sub-1_ses-18516041_tis-1-2_cell-c6_icephys.nwb: 3 issues
+2026-12-26 13:34:19,239 [    INFO] [214/297] sub-1/sub-1_ses-18516013_tis-1-2_cell-c3_icephys.nwb: 3 issues
+2026-12-26 13:34:19,392 [    INFO] [215/297] sub-1/sub-1_ses-18516006_tis-1-1_icephys.nwb: 3 issues
+2026-12-26 13:34:20,030 [    INFO] [216/297] sub-1/sub-1_ses-18516029_tis-1-2_cell-c5_icephys.nwb: 3 issues
+2026-12-26 13:34:20,222 [    INFO] [217/297] sub-1/sub-1_ses-18516009_tis-1-2_cell-c3_icephys.nwb: 3 issues
+2026-12-26 13:34:20,833 [    INFO] [218/297] sub-1/sub-1_ses-18516002_tis-1-1_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:22,281 [    INFO] [219/297] sub-1/sub-1_ses-18516016_tis-1-2_cell-c4_icephys.nwb: 3 issues
+2026-12-26 13:34:22,606 [    INFO] [220/297] sub-1/sub-1_ses-18516010_tis-1-2_cell-c3_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:22,975 [    INFO] [221/297] sub-1/sub-1_ses-18516000_tis-1-1_icephys.nwb: 3 issues
+2026-12-26 13:34:23,283 [    INFO] [222/297] sub-1/sub-1_ses-18516033_tis-1-2_cell-c5_icephys.nwb: 3 issues
+2026-12-26 13:34:23,567 [    INFO] [223/297] sub-1/sub-1_ses-18516028_tis-1-2_cell-c5_icephys.nwb: 3 issues
+2026-12-26 13:34:23,636 [    INFO] [224/297] sub-1/sub-1_ses-18516003_tis-1-1_icephys.nwb: 3 issues
+2026-12-26 13:34:24,029 [    INFO] [225/297] sub-1/sub-1_ses-18516030_tis-1-2_cell-c5_icephys.nwb: 3 issues
+2026-12-26 13:34:25,416 [    INFO] [226/297] sub-1/sub-1_ses-18516042_tis-1-2_cell-c6_icephys.nwb: 3 issues
+2026-12-26 13:34:26,474 [    INFO] [227/297] sub-1/sub-1_ses-18516043_tis-1-2_cell-c6_icephys.nwb: 3 issues
+2026-12-26 13:34:26,641 [    INFO] [228/297] sub-1/sub-1_ses-18516026_tis-1-2_cell-c4_icephys.nwb: 3 issues
+2026-12-26 13:34:26,855 [    INFO] [229/297] sub-1/sub-1_ses-18516005_tis-1-1_icephys.nwb: 3 issues
+2026-12-26 13:34:27,626 [    INFO] [230/297] sub-1/sub-1_ses-18516040_tis-1-2_cell-c6_icephys.nwb: 3 issues
+2026-12-26 13:34:27,844 [    INFO] [231/297] sub-2/sub-2_ses-18518034_tis-2-2_cell-c12_icephys.nwb: 3 issues
+2026-12-26 13:34:29,047 [    INFO] [232/297] sub-2/sub-2_ses-18518005_cell-c8_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:29,220 [    INFO] [233/297] sub-2/sub-2_ses-18518012_icephys.nwb: 3 issues
+2026-12-26 13:34:29,545 [    INFO] [234/297] sub-1/sub-1_ses-18516011_tis-1-2_cell-c3_icephys.nwb: 3 issues
+2026-12-26 13:34:29,857 [    INFO] [235/297] sub-2/sub-2_ses-18518055_tis-2-2_cell-c14_icephys.nwb: 3 issues
+2026-12-26 13:34:30,332 [    INFO] [236/297] sub-2/sub-2_ses-18519001_tis-2-2_cell-c15_icephys.nwb: 3 issues
+2026-12-26 13:34:30,775 [    INFO] [237/297] sub-2/sub-2_ses-18518039_tis-2-2_cell-c13_icephys.nwb: 3 issues
+2026-12-26 13:34:31,056 [    INFO] [238/297] sub-2/sub-2_ses-18518029_tis-2-2_cell-c11_icephys.nwb: 4 issues
+2026-12-26 13:34:31,697 [    INFO] [239/297] sub-2/sub-2_ses-18518018_tis-2-2_cell-c10_icephys.nwb: 3 issues
+2026-12-26 13:34:33,603 [    INFO] [240/297] sub-2/sub-2_ses-18518002_cell-c8_icephys.nwb: 3 issues
+2026-12-26 13:34:34,169 [    INFO] [241/297] sub-2/sub-2_ses-18518056_tis-2-2_cell-c14_icephys.nwb: 3 issues
+2026-12-26 13:34:34,481 [    INFO] [242/297] sub-2/sub-2_ses-18518046_tis-2-2_cell-c13_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:34,614 [    INFO] [243/297] sub-2/sub-2_ses-18519004_tis-2-2_cell-c16_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:34,750 [    INFO] [244/297] sub-2/sub-2_ses-18519000_tis-2-2_cell-c15_icephys.nwb: 3 issues
+2026-12-26 13:34:34,765 [    INFO] [245/297] sub-2/sub-2_ses-18518025_tis-2-2_cell-c11_icephys.nwb: 3 issues
+2026-12-26 13:34:35,352 [    INFO] [246/297] sub-2/sub-2_ses-18518051_tis-2-2_cell-c13_icephys.nwb: 4 issues
+2026-12-26 13:34:36,222 [    INFO] [247/297] sub-2/sub-2_ses-18518043_tis-2-2_cell-c13_icephys.nwb: 3 issues
+2026-12-26 13:34:36,677 [    INFO] [248/297] sub-2/sub-2_ses-18518042_tis-2-2_cell-c13_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:38,290 [    INFO] [249/297] sub-2/sub-2_ses-18518000_tis-2-1_cell-c8_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:38,777 [    INFO] [250/297] sub-2/sub-2_ses-18518038_tis-2-2_cell-c13_icephys.nwb: 3 issues
+2026-12-26 13:34:39,101 [    INFO] [251/297] sub-2/sub-2_ses-18518016_tis-2-2_cell-c10_icephys.nwb: 3 issues
+2026-12-26 13:34:39,881 [    INFO] [252/297] sub-2/sub-2_ses-18518049_tis-2-2_cell-c13_icephys.nwb: 3 issues
+2026-12-26 13:34:39,897 [    INFO] [253/297] sub-2/sub-2_ses-18518023_tis-2-2_cell-c11_icephys.nwb: 3 issues
+2026-12-26 13:34:40,410 [    INFO] [254/297] sub-2/sub-2_ses-18519003_tis-2-2_cell-c15_icephys.nwb: 3 issues
+2026-12-26 13:34:40,580 [    INFO] [255/297] sub-2/sub-2_ses-18518001_cell-c8_icephys.nwb: 3 issues
+2026-12-26 13:34:41,816 [    INFO] [256/297] sub-2/sub-2_ses-18518035_tis-2-2_cell-c12_icephys.nwb: 4 issues
+2026-12-26 13:34:42,429 [    INFO] [257/297] sub-2/sub-2_ses-18518053_tis-2-2_cell-c14_icephys.nwb: 3 issues
+2026-12-26 13:34:42,628 [    INFO] [258/297] sub-2/sub-2_ses-18518021_tis-2-2_cell-c10_icephys.nwb: 3 issues
+2026-12-26 13:34:42,688 [    INFO] [259/297] sub-2/sub-2_ses-18518047_tis-2-2_cell-c13_icephys.nwb: 3 issues
+2026-12-26 13:34:43,228 [    INFO] [260/297] sub-2/sub-2_ses-18518040_tis-2-2_cell-c13_icephys.nwb: 3 issues
+2026-12-26 13:34:43,331 [    INFO] [261/297] sub-2/sub-2_ses-18518050_tis-2-2_cell-c13_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_1' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:45,197 [    INFO] [262/297] sub-2/sub-2_ses-18518017_tis-2-2_cell-c10_icephys.nwb: 3 issues
+2026-12-26 13:34:45,638 [    INFO] [263/297] sub-2/sub-2_ses-18519007_tis-2-2_cell-c16_icephys.nwb: 3 issues
+2026-12-26 13:34:46,285 [    INFO] [264/297] sub-2/sub-2_ses-18518013_icephys.nwb: 3 issues
+2026-12-26 13:34:46,598 [    INFO] [265/297] sub-2/sub-2_ses-18518028_tis-2-2_cell-c11_icephys.nwb: 3 issues
+2026-12-26 13:34:46,658 [    INFO] [266/297] sub-2/sub-2_ses-18518060_tis-2-2_cell-c14_icephys.nwb: 3 issues
+2026-12-26 13:34:47,261 [    INFO] [267/297] sub-2/sub-2_ses-18519006_tis-2-2_cell-c16_icephys.nwb: 3 issues
+2026-12-26 13:34:47,388 [    INFO] [268/297] sub-2/sub-2_ses-18519008_tis-2-2_cell-c16_icephys.nwb: 3 issues
+2026-12-26 13:34:48,263 [    INFO] [269/297] sub-2/sub-2_ses-18519005_tis-2-2_cell-c16_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:48,407 [    INFO] [270/297] sub-2/sub-2_ses-18518031_tis-2-2_cell-c12_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:48,957 [    INFO] [271/297] sub-2/sub-2_ses-18518015_tis-2-2_cell-c10_icephys.nwb: 3 issues
+2026-12-26 13:34:49,910 [    INFO] [272/297] sub-2/sub-2_ses-18518041_tis-2-2_cell-c13_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:50,381 [    INFO] [273/297] sub-2/sub-2_ses-18518032_tis-2-2_cell-c12_icephys.nwb: 3 issues
+2026-12-26 13:34:50,384 [    INFO] [274/297] sub-2/sub-2_ses-18518054_tis-2-2_cell-c14_icephys.nwb: 3 issues
+2026-12-26 13:34:50,395 [    INFO] [275/297] sub-2/sub-2_ses-18518052_tis-2-2_cell-c14_icephys.nwb: 3 issues
+2026-12-26 13:34:52,130 [    INFO] [276/297] sub-2/sub-2_ses-18518020_tis-2-2_cell-c10_icephys.nwb: 3 issues
+2026-12-26 13:34:52,880 [    INFO] [277/297] sub-2/sub-2_ses-18518004_cell-c8_icephys.nwb: 3 issues
+2026-12-26 13:34:52,980 [    INFO] [278/297] sub-2/sub-2_ses-18518036_tis-2-2_cell-c12_icephys.nwb: 3 issues
+2026-12-26 13:34:53,227 [    INFO] [279/297] sub-2/sub-2_ses-18518045_tis-2-2_cell-c13_icephys.nwb: 3 issues
+2026-12-26 13:34:54,066 [    INFO] [280/297] sub-2/sub-2_ses-18518026_tis-2-2_cell-c11_icephys.nwb: 3 issues
+2026-12-26 13:34:54,281 [    INFO] [281/297] sub-2/sub-2_ses-18518019_tis-2-2_cell-c10_icephys.nwb: 3 issues
+2026-12-26 13:34:56,155 [    INFO] [282/297] sub-2/sub-2_ses-18518058_tis-2-2_cell-c14_icephys.nwb: 3 issues
+2026-12-26 13:34:56,754 [    INFO] [283/297] sub-2/sub-2_ses-18518003_cell-c8_icephys.nwb: 3 issues
+2026-12-26 13:34:56,758 [    INFO] [284/297] sub-2/sub-2_ses-18518037_tis-2-2_cell-c12_icephys.nwb: 3 issues
+2026-12-26 13:34:56,978 [    INFO] [285/297] sub-2/sub-2_ses-18518014_icephys.nwb: 3 issues
+2026-12-26 13:34:57,675 [    INFO] [286/297] sub-2/sub-2_ses-18518033_tis-2-2_cell-c12_icephys.nwb: 3 issues
+2026-12-26 13:34:57,970 [    INFO] [287/297] sub-2/sub-2_ses-18518027_tis-2-2_cell-c11_icephys.nwb: 3 issues
+2026-12-26 13:34:58,028 [    INFO] [288/297] sub-2/sub-2_ses-18518044_tis-2-2_cell-c13_icephys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:59,186 [    INFO] [289/297] sub-2/sub-2_ses-18518022_tis-2-2_cell-c11_icephys.nwb: 3 issues
+2026-12-26 13:34:59,596 [    INFO] [290/297] sub-2/sub-2_ses-18519002_tis-2-2_cell-c15_icephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'index_0' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-26 13:34:59,945 [    INFO] [291/297] sub-2/sub-2_ses-18518010_icephys.nwb: 3 issues
+2026-12-26 13:35:00,288 [    INFO] [292/297] sub-2/sub-2_ses-18518024_tis-2-2_cell-c11_icephys.nwb: 3 issues
+2026-12-26 13:35:00,693 [    INFO] [293/297] sub-2/sub-2_ses-18518057_tis-2-2_cell-c14_icephys.nwb: 3 issues
+2026-12-26 13:35:01,591 [    INFO] [294/297] sub-2/sub-2_ses-18518048_tis-2-2_cell-c13_icephys.nwb: 3 issues
+2026-12-26 13:35:01,629 [    INFO] [295/297] sub-2/sub-2_ses-18518011_icephys.nwb: 3 issues
+2026-12-26 13:35:02,247 [    INFO] [296/297] sub-2/sub-2_ses-18518059_tis-2-2_cell-c14_icephys.nwb: 3 issues
+2026-12-26 13:35:02,721 [    INFO] [297/297] sub-2/sub-2_ses-18518030_tis-2-2_cell-c11_icephys.nwb: 3 issues
+2026-12-26 13:35:04,183 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1214
+By severity:
+  ERROR: 594
+  WARNING: 323
+  INFO: 297
+By validator:
+  nwbinspector: 917
+  dandi: 297
+By standard:
+  N/A: 917
+  DANDI-LAYOUT: 297
+2026-12-26 13:35:04,184 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.32.09Z-3797.log
+2026-12-26 13:35:04,925 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.35.04Z-68310.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
